@@ -65,12 +65,12 @@ settings down below.
 
 STUN server = nc-workhorse.example.org:1271 
 TURN server: 
- -'turn and turns' 
+ - 'turn and turns' 
  - turnserver+port: nc-workhorse.example.org:1271 
  - secret: c607be95a92bea6832298ae991b92f5f943fd346a189f7eb7da82c356b8d073a 
  - 'udp & tcp' 
 High-performance backend: 
- - wws://nc-workhorse.example.org/standalone-signaling
+ ↳wws://nc-workhorse.example.org/standalone-signaling
  - nextcloud.example01.org -> 52523fa7a7088da7ef8e804cb8acbc6d 
  - nextcloud.example02.org -> 883eba7cb3670352dcf51e743a6b3356 
 ====================================================================== 
@@ -81,6 +81,4 @@ Notifications regarding SSL-Certificates get sent to:
 ====================================================================== 
 Nginx got installed which acts as a reverse proxy for your selected 
 services.No extra configuration needed. 
-======================================================================
-
-Thank you for using this script.
+====================================================================== 
