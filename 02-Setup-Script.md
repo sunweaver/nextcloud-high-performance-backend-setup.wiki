@@ -27,6 +27,14 @@ Im folgenden Dialog müssen Sie die Domain des Servers eingeben auf dem das Scri
 
 In unserem Bsp. hier ist das die Domain: „dc_talk.examleserver.de“
 
+<img width="495" alt="04" src="https://user-images.githubusercontent.com/109531545/182040413-d94ec01c-d716-4a47-a55d-532f5e80baf2.PNG">
+
+Hier gibt einem das Script die Möglichkeit den Speicherort für die jetzt erzeugten Keys selbst nochmal anzupassen. Standarmessig wird die Datei in dem Scriptverzeichnis als „nextcloud-hpb.secrets“ angelegt.
+
+<img width="495" alt="05" src="https://user-images.githubusercontent.com/109531545/182040434-a8cc3019-d072-4534-b009-8cc9aa46a452.PNG">
+
+
+
 
 
 
