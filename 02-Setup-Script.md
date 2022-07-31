@@ -53,6 +53,49 @@ Im folgend dialog können Sie den SSH Zugang deaktivieren. Standardmässig würd
 Jetzt läuft das Script durch und konfiguriert und Installiert alles automatisch. Sie erhalten wenn alles durchläuft eine Zusammenfassung mit allen Daten die Sie für die Nextcloud konfiguration benötigen. Diese Konfiguration ist auch in dem Script Ordner unter „nextcloud-hpb.secrets“ abgespeichert.
 
 
+====================================================================== 
+The Collabora Online service got installed. To set it up, 
+log into all of your Nextcloud instances with an adminstrator account. 
+- nextcloud.example01.org
+- nextcloud.example02.org
+     
+Then install the Nextcloud Office app and navigate to 
+Settings -> Administration -> Nextcloud Office. 
+Now select 'Use your own server' and type in 'https://nc-workhorse.example.org. 
+Please note that you need to have a working HTTPS setup on your 
+Nextcloud server in order to get Nextcloud Office working. 
+====================================================================== 
+The services coturn janus nats-server and nextcloud-signaling-spreed 
+got installed. To set it up, log into all of your Nextcloud 
+instances with an adminstrator account and install the Talk app. 
+Then navigate to Settings -> Administration -> Talk and put in the 
+settings down below. 
+- nextcloud.example01.org
+- nextcloud.example02.org
+
+STUN server = nc-workhorse.example.org:1271 
+TURN server: 
+ ↳ 'turn and turns' 
+ ↳ turnserver+port: nc-workhorse.example.org:1271 
+ ↳ secret: c607be95a92bea6832298ae991b92f5f943fd346a189f7eb7da82c356b8d073a 
+ ↳ 'udp & tcp' 
+High-performance backend: 
+ ↳wws://nc-workhorse.example.org/standalone-signaling
+ ↳ nextcloud.example01.org -> 52523fa7a7088da7ef8e804cb8acbc6d 
+ ↳ nextcloud.example02.org -> 883eba7cb3670352dcf51e743a6b3356 
+====================================================================== 
+SSL certificate we're installed successfully and get refreshed 
+automatically by Certbot. 
+Notifications regarding SSL-Certificates get sent to: 
+ ↳ '[mirco@rohloff.de](mailto:mirco@rohloff.de)' 
+====================================================================== 
+Nginx got installed which acts as a reverse proxy for your selected 
+services.No extra configuration needed. 
+====================================================================== 
+
+Thank you for using this script.
+
+
 
 
 
