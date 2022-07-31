@@ -19,6 +19,7 @@ Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie de
 
 <img width="495" alt="02" src="https://user-images.githubusercontent.com/109531545/182040303-274d2c5e-1246-4cf9-9f23-d6da5866baa1.PNG">
 
+
 In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma wie hier im Dialog dargestellt.<br>
 In unserem Bsp. hier sind das die Domains _„nextcloud.example01.org, nextcloud.example02.org“_:<br>
 <img width="495" alt="03" src="https://user-images.githubusercontent.com/109531545/182040353-fa6f92c3-a521-4d51-ba11-728ec671fc35.PNG">
