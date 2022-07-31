@@ -43,7 +43,7 @@ Im folgenden Dialog können Sie den SSH-Zugang deaktivieren. Standardmäßig wü
 Jetzt läuft das Script durch, konfiguriert und installiert alles automatisch. Sie erhalten wenn alles durchgelaufen ist eine Zusammenfassung mit allen Daten, die Sie für die Nextcloud-Konfiguration benötigen. Diese Konfiguration ist auch in dem Skript-Ordner unter _„nextcloud-hpb.secrets“_ abgespeichert.
 
 
-als Ausgabe bekommen Sie alle Keys und Urls die Sie für die Nextcloud erweiterung brauchen. hier sehen Sie eine Bsp Ausgabe die auch in der Datei „nextcloud-hpb.secrets“ in den Install Ordner abgespeichert wurde. diese Daten tragen Sie unter einstellungen in Ihrer Nextcloud im Talk und NextcloudOffice Modul ein.
+Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein.
 
 > The Collabora Online service got installed. To set it up, 
 > log into all of your Nextcloud instances with an adminstrator account. 
@@ -92,4 +92,4 @@ als Ausgabe bekommen Sie alle Keys und Urls die Sie für die Nextcloud erweiteru
 >
 > Thanks for using this script :-)
 
- Die Keys un Urls tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie hier!
+ Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
