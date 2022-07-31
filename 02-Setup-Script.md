@@ -50,6 +50,10 @@ Im folgend dialog können Sie den SSH Zugang deaktivieren. Standardmässig würd
 
 <img width="495" alt="08" src="https://user-images.githubusercontent.com/109531545/182040542-f8554d5d-9ab7-4c1d-9039-7eeea274d010.PNG">
 
+Jetzt läuft das Script durch und konfiguriert und Installiert alles automatisch. Sie erhalten wenn alles durchläuft eine Zusammenfassung mit allen Daten die Sie für die Nextcloud konfiguration benötigen. Diese Konfiguration ist auch in dem Script Ordner unter „nextcloud-hpb.secrets“ abgespeichert.
+
+
+
 
 
 
