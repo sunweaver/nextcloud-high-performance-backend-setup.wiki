@@ -92,4 +92,4 @@ als Ausgabe bekommen Sie alle Keys und Urls die Sie für die Nextcloud erweiteru
 >
 > Thanks for using this script :-)
 
- 
+ Die Keys un Urls tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie hier!
