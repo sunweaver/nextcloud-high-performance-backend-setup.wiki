@@ -1,4 +1,4 @@
-## Installation:
+## Installation
 
 Sie laden die Datei des Installationscripts mit _„wget“_ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
 `wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/heads/main.zip`<br>
