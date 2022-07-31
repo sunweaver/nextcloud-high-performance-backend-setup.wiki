@@ -87,7 +87,7 @@ High-performance backend:
 SSL certificate we're installed successfully and get refreshed 
 automatically by Certbot. 
 Notifications regarding SSL-Certificates get sent to: 
- ↳ '[mirco@rohloff.de](mailto:mirco@rohloff.de)' 
+ ↳ '[mirco@rohloff.de](mailto:john@example.org)' 
 ====================================================================== 
 Nginx got installed which acts as a reverse proxy for your selected 
 services.No extra configuration needed. 
