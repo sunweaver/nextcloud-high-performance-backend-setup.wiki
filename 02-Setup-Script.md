@@ -72,12 +72,14 @@ High-performance backend:
  ↳wws://nc-workhorse.example.org/standalone-signaling
  - nextcloud.example01.org -> 52523fa7a7088da7ef8e804cb8acbc6d 
  - nextcloud.example02.org -> 883eba7cb3670352dcf51e743a6b3356 
-====================================================================== 
+----------------------------------------------------------------------
 SSL certificate we're installed successfully and get refreshed 
 automatically by Certbot. 
 Notifications regarding SSL-Certificates get sent to: 
  - [john@example.org](mailto:john@example.org)
-====================================================================== 
+---------------------------------------------------------------------- 
 Nginx got installed which acts as a reverse proxy for your selected 
 services.No extra configuration needed. 
-====================================================================== 
+----------------------------------------------------------------------
+
+ 
