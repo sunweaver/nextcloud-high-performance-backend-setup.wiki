@@ -33,6 +33,25 @@ Hier gibt einem das Script die Möglichkeit den Speicherort für die jetzt erzeu
 
 <img width="495" alt="05" src="https://user-images.githubusercontent.com/109531545/182040434-a8cc3019-d072-4534-b009-8cc9aa46a452.PNG">
 
+Hier können Sie Ihre Email Adresse sowie einen Mailserver eingeben damit der Server ihnen auch Statusinformationen zusenden kann. Bitte geben Sei folgende Daten ein damit auf dem Server der passende Smarthost in Dovecot konfiguriert werden kann:
+
+- Emailadresse
+- Mailserver (in Umsetzug)
+- Username (in Umsetzug)
+- Passwort (in Umsetzug)
+
+<img width="495" alt="06" src="https://user-images.githubusercontent.com/109531545/182040472-a6111ebe-1c6f-4183-a075-1ef914a32dac.PNG">
+
+Im folgende Dialog bestätigen Sie bitte das letsencypt Zertifikat. Dies ist nötig damit Ihre Nextcloud Instanz und der Server verschlüsselt kommunizieren können.
+
+<img width="495" alt="07" src="https://user-images.githubusercontent.com/109531545/182040514-13f09fc2-a795-4805-b688-1064de67ff18.PNG">
+
+Im folgend dialog können Sie den SSH Zugang deaktivieren. Standardmässig würde nwir empfehlen ihn nicht zu deaktivieren. Wenn man aber den Server noch besser absichern will kann man den Ssh Zugriff hier einfach abschalten.
+
+<img width="495" alt="08" src="https://user-images.githubusercontent.com/109531545/182040542-f8554d5d-9ab7-4c1d-9039-7eeea274d010.PNG">
+
+
+
 
 
 
