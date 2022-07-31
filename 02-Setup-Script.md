@@ -42,7 +42,6 @@ Im folgenden Dialog können Sie den SSH-Zugang deaktivieren. Standardmäßig wü
 
 Jetzt läuft das Script durch, konfiguriert und installiert alles automatisch. Sie erhalten wenn alles durchgelaufen ist eine Zusammenfassung mit allen Daten, die Sie für die Nextcloud-Konfiguration benötigen. Diese Konfiguration ist auch in dem Skript-Ordner unter _„nextcloud-hpb.secrets“_ abgespeichert.
 
-
 ====================================================================== 
 The Collabora Online service got installed. To set it up, 
 log into all of your Nextcloud instances with an adminstrator account. 
@@ -65,10 +64,10 @@ settings down below.
 
 STUN server = nc-workhorse.example.org:1271 
 TURN server: 
- - 'turn and turns' 
+ - turn and turns
  - turnserver+port: nc-workhorse.example.org:1271 
  - secret: c607be95a92bea6832298ae991b92f5f943fd346a189f7eb7da82c356b8d073a 
- - 'udp & tcp' 
+ - udp & tcp
 High-performance backend: 
  ↳wws://nc-workhorse.example.org/standalone-signaling
  - nextcloud.example01.org -> 52523fa7a7088da7ef8e804cb8acbc6d 
@@ -77,7 +76,7 @@ High-performance backend:
 SSL certificate we're installed successfully and get refreshed 
 automatically by Certbot. 
 Notifications regarding SSL-Certificates get sent to: 
- - '[john@example.org](mailto:john@example.org)' 
+ - [john@example.org](mailto:john@example.org)
 ====================================================================== 
 Nginx got installed which acts as a reverse proxy for your selected 
 services.No extra configuration needed. 
