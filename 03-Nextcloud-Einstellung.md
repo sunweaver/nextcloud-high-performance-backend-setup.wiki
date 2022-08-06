@@ -1,4 +1,4 @@
-## Collabora Office:
+## Collabora Office
 Eintragen der Url für den Collabora-Server. Im Bsp war das "nc-workhorse.example.org"
 
 <img width="905" alt="office_install" src="https://user-images.githubusercontent.com/109531545/183247468-6829c163-0277-45da-80cc-35c4ee9b51b9.PNG">
