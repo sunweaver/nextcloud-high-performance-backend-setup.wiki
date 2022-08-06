@@ -22,7 +22,7 @@ Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie de
 <br>
 <br>
 In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma wie hier im Dialog dargestellt.<br>
-In unserem Bsp. hier sind das die Domains _„nextcloud.example01.org, nextcloud.example02.org“_:<br>
+In unserem Bsp. hier sind das die Domains _„nextcloud.domain01.org, nextcloud.domain02.org“_:<br>
 <img width="495" alt="03" src="https://user-images.githubusercontent.com/109531545/182040353-fa6f92c3-a521-4d51-ba11-728ec671fc35.PNG">
 
 Im folgenden Dialog müssen Sie die Domain des Servers eingeben, auf dem das Script aufgeführt wird. Für diese Domain wird dann später von dem Script ein Lets Encrypt-Zertifikat erstellt, damit die ganze Kommunikation zwischen Nextcloud und dem Server verschlüsselt abläuft.<br>
@@ -51,56 +51,10 @@ Jetzt läuft das Script durch, konfiguriert und installiert alles automatisch. S
 
 
 
-Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein.
+Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein. Kopieren Sie sich die Ausgabe des Scripts da Sie die Daten jetzt in die [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
 ![10](https://user-images.githubusercontent.com/109531545/183246795-9e0978dd-3d51-49e7-9a8b-7c29d7edc328.png)
 
 
-> The Collabora Online service got installed. To set it up, 
-> log into all of your Nextcloud instances with an adminstrator account. 
-> - nextcloud.example01.org
-> - nextcloud.example02.org
->      
-> Then install the Nextcloud Office app and navigate to 
-> Settings -> Administration -> Nextcloud Office. 
-> Now select 'Use your own server' and type in 'https://nc-workhorse.example.org. 
-> Please note that you need to have a working HTTPS setup on your 
-> Nextcloud server in order to get Nextcloud Office working. 
->
-> The services coturn janus nats-server and nextcloud-signaling-spreed 
-> got installed. To set it up, log into all of your Nextcloud 
-> instances with an adminstrator account and install the Talk app. 
-> Then navigate to Settings -> Administration -> Talk and put in the 
-> settings down below. 
-> - nextcloud.example01.org
-> - nextcloud.example02.org
->
-> <br>
-> STUN server = nc-workhorse.example.org:1271 
->
-> TURN server: 
->  - turn and turns
->  - turnserver+port: nc-workhorse.example.org:1271 
->  - secret: c607be95a92bea6832298ae991b92f5f943fd346a189f7eb7da82c356b8d073a 
->  - udp & tcp
->
-> High-performance backend: 
->  ↳wws://nc-workhorse.example.org/standalone-signaling
->  - nextcloud.example01.org -> 52523fa7a7088da7ef8e804cb8acbc6d 
->  - nextcloud.example02.org -> 883eba7cb3670352dcf51e743a6b3356 
->
->
-> SSL certificate we're installed successfully and get refreshed 
-> automatically by Certbot. 
-> Notifications regarding SSL-Certificates get sent to: 
->  - [john@example.org](mailto:john@example.org)
->
->
-> Nginx got installed which acts as a reverse proxy for your selected 
-> services.No extra configuration needed. 
->
->
->
-> Thanks for using this script :-)
 
- Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
+Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
