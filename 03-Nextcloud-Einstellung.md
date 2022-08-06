@@ -1,6 +1,6 @@
-Nextcloud Config
+##Allgemein:
 
-Collabora Office:
+## Collabora Office:
 Eintragen der Url für den Collabroa Server. Im Bsp war das "nc-workhorse.example.org"
 
 <img width="905" alt="office_install" src="https://user-images.githubusercontent.com/109531545/183247468-6829c163-0277-45da-80cc-35c4ee9b51b9.PNG">
@@ -11,7 +11,8 @@ Wählen Sei in der gleichen Seite noch aus ob Sie als vorgabe .odt oder .docx al
 
 
 
-Talk und high Performance Backend
+## Talk und high Performance Backend
+Wenn Sie die Daten in die Maske eingeben prüft die Seite die Einstellungen und zeigt ihnen dann hinter dem Eingabekasten einen grünen Hacken.
 
 <img width="1026" alt="talk_config" src="https://user-images.githubusercontent.com/109531545/183247497-6a33ad24-097e-4c3a-8084-e187c34522e3.PNG">
 
