@@ -17,7 +17,8 @@ Starten Sie die Installation mit dem Befehl<br>
 
 Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie den Talk-Server und Collabora Office installieren wollen oder jeweils nur das eine oder andere. Dies kann in größeren Umgebungen Sinn machen. Wir empfehlen hier erstmal beides auf einem Server zu installieren<br>
 
-<img width="495" alt="02" src="https://user-images.githubusercontent.com/109531545/182040303-274d2c5e-1246-4cf9-9f23-d6da5866baa1.PNG">
+<img width="495" alt="02" src="https://user-images.githubusercontent.com/109531545/183246730-aa92a07a-006d-43f0-9024-67ebe56a12e6.PNG">
+
 <br>
 <br>
 In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma wie hier im Dialog dargestellt.<br>
