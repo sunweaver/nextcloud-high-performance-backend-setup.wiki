@@ -29,5 +29,5 @@ Hier finden Sie eine zusammenstellung von Beschreibungen und Installations Anlei
 * [Nextcloud All In One - on Github](https://github.com/nextcloud/all-in-one)
 
 ## Misc
-* [Digitalcourage - Freie software für Bildung}(https://digitalcourage.de/netzwerk-freie-schulsoftware)
+* [Digitalcourage - Freie software für Bildung](https://digitalcourage.de/netzwerk-freie-schulsoftware)
 
