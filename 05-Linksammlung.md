@@ -11,7 +11,7 @@ Beschreibungen:
 
 * [Talk vs Talk mit High Performance Backend](https://www.hosting.de/blog/talk-vs-talk-mit-hpb/)
 * [Apfelcast Talk Messenger & STUN/TURN Server Installation ](https://www.youtube.com/watch?v=gQFDKmmorOU)
-* [Schulportal Hessen per Saml Anbinden](https://support.schulportal.hessen.de/knowledgebase.php?article=1157)
+* [Schulportal Hessen per Saml an die Nextcloud anbinden](https://support.schulportal.hessen.de/knowledgebase.php?article=1157)
 
 
 Installationsbeschreibungen:
