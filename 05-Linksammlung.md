@@ -1,4 +1,4 @@
-# Linksammlung
+Hier finden Sie eine zusammenstellung von Beschreibungen und Installations Anleitungen und Konfigurationen zu den verwendeten Programmen.
 
 ## Applikationen:
 
