@@ -12,7 +12,7 @@ Beschreibungen:
 * [Apfelcast Talk Messenger & STUN/TURN Server Installation ](https://www.youtube.com/watch?v=gQFDKmmorOU)
 
 
-Installationsbeschreibungen im Netz:
+Installationsbeschreibungen:
 
 * [Arno Wetzel - Talk mit coturn und eigenem Signaling-Server (High Performance Backend)](https://arnowelzel.de/nextcloud-talk-mit-coturn-und-eigenem-signaling-server)
 * [Carsten Rieger - Nextcloud mit einem eigenen coturn-Server](https://www.c-rieger.de/nextcloud-und-coturn/)
