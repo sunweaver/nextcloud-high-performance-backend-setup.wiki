@@ -1,6 +1,6 @@
-Linksammlung
+# Linksammlung
 
-Applikationen:
+## Applikationen:
 
 * [Nextcloud Talk](https://apps.nextcloud.com/apps/spreed)
 * [Nextcloud Talk Grundlagen](https://docs.nextcloud.com/server/latest/user_manual/de/talk/talk_basics.html)
@@ -9,7 +9,7 @@ Applikationen:
 * [SSO & SAML authentication](https://apps.nextcloud.com/apps/user_saml)
 
 
-Beschreibungen:
+## Beschreibungen:
 
 * [Talk vs Talk mit High Performance Backend](https://www.hosting.de/blog/talk-vs-talk-mit-hpb/)
 * [Nextcloud Talk Api](https://nextcloud-talk.readthedocs.io/en/latest/)
@@ -17,7 +17,7 @@ Beschreibungen:
 * [Schulportal Hessen per Saml an die Nextcloud anbinden](https://support.schulportal.hessen.de/knowledgebase.php?article=1157)
 
 
-Installationsbeschreibungen:
+## Installationsbeschreibungen:
 
 * [Arno Wetzel - Talk mit coturn und eigenem Signaling-Server (High Performance Backend)](https://arnowelzel.de/nextcloud-talk-mit-coturn-und-eigenem-signaling-server)
 * [Carsten Rieger - Nextcloud mit einem eigenen coturn-Server](https://www.c-rieger.de/nextcloud-und-coturn/)
