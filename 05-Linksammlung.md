@@ -28,4 +28,6 @@ Hier finden Sie eine zusammenstellung von Beschreibungen und Installations Anlei
 * [Collabora Multihost config](https://sdk.collaboraonline.com/docs/installation/Configuration.html#security-settings)
 * [Nextcloud All In One - on Github](https://github.com/nextcloud/all-in-one)
 
+## Misc
+* [Digitalcourage - Freie software für Bildung}(https://digitalcourage.de/netzwerk-freie-schulsoftware)
 
