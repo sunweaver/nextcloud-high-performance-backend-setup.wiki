@@ -4,6 +4,8 @@ Applikationen:
 
 * [Nextcloud Talk](https://apps.nextcloud.com/apps/spreed)
 * [Nextcloud Talk Grundlagen](https://docs.nextcloud.com/server/latest/user_manual/de/talk/talk_basics.html)
+* [Nextcloud-spreed-signaling on Github](https://github.com/strukturag/nextcloud-spreed-signaling)
+* [Collaboraoffice for Debian Download .deb](https://www.collaboraoffice.com/code-install-and-test/)
 * [SSO & SAML authentication](https://apps.nextcloud.com/apps/user_saml)
 
 
