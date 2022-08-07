@@ -4,6 +4,7 @@ Applikationen:
 
 * [Nextcloud Talk](https://apps.nextcloud.com/apps/spreed)
 * [Nextcloud Talk Grundlagen](https://docs.nextcloud.com/server/latest/user_manual/de/talk/talk_basics.html)
+* [SSO & SAML authentication](https://apps.nextcloud.com/apps/user_saml)
 
 
 Beschreibungen:
