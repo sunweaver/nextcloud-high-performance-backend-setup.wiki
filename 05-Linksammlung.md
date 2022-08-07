@@ -23,6 +23,8 @@ Installationsbeschreibungen:
 * [Carsten Rieger - Nextcloud mit einem eigenen coturn-Server](https://www.c-rieger.de/nextcloud-und-coturn/)
 * [Carsten Rieger- High Performance Backend (Talk-App und Signaling-Server)](https://www.c-rieger.de/nextcloud-high-performance-backend-talk-app-und-signaling-server/)
 * [hanssonit.se Talk und HPB Install Skript on github](https://github.com/nextcloud/vm/blob/master/apps/talk.sh)
-
+https://markus-blog.de/index.php/2020/07/30/how-to-install-nextcloud-talk-high-performance-backend-with-stun-turnserver-on-ubuntu/
+https://schulnetzkonzept.de/spreed
+Collabora Multihost config https://sdk.collaboraonline.com/docs/installation/Configuration.html#security-settings
 
 
