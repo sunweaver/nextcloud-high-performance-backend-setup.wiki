@@ -26,5 +26,6 @@ Hier finden Sie eine zusammenstellung von Beschreibungen und Installations Anlei
 * [Marcus Blog HPB Config](https://markus-blog.de/index.php/2020/07/30/how-to-install-nextcloud-talk-high-performance-backend-with-stun-turnserver-on-ubuntu/)
 * [Schulnetz Konzept Spreed Config](https://schulnetzkonzept.de/spreed)
 * [Collabora Multihost config](https://sdk.collaboraonline.com/docs/installation/Configuration.html#security-settings)
+* [Nextcloud All In One - on Github](https://github.com/nextcloud/all-in-one)
 
 
