@@ -13,7 +13,7 @@ Installationsbeschreibungen im Netz:
 * [Talk vs Talk mit High Performance Backend](https://www.hosting.de/blog/talk-vs-talk-mit-hpb/)
 * [Apfelcast Talk Messenger & STUN/TURN Server Installation ](https://www.youtube.com/watch?v=gQFDKmmorOU)
 
-* [Arno Wetzel ](https://arnowelzel.de/nextcloud-talk-mit-coturn-und-eigenem-signaling-server)
+* [Arno Wetzel - Talk mit coturn und eigenem Signaling-Server (High Performance Backend)](https://arnowelzel.de/nextcloud-talk-mit-coturn-und-eigenem-signaling-server)
 
 * [Carsten Rieger - Nextcloud mit einem eigenen coturn-Server](https://www.c-rieger.de/nextcloud-und-coturn/)
 
