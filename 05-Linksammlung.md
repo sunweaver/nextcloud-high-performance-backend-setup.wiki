@@ -6,19 +6,17 @@ Applikationen:
 * [Nextcloud Talk Grundlagen](https://docs.nextcloud.com/server/latest/user_manual/de/talk/talk_basics.html)
 
 
-
-
-Installationsbeschreibungen im Netz:
+Beschreibungen:
 
 * [Talk vs Talk mit High Performance Backend](https://www.hosting.de/blog/talk-vs-talk-mit-hpb/)
 * [Apfelcast Talk Messenger & STUN/TURN Server Installation ](https://www.youtube.com/watch?v=gQFDKmmorOU)
 
+
+Installationsbeschreibungen im Netz:
+
 * [Arno Wetzel - Talk mit coturn und eigenem Signaling-Server (High Performance Backend)](https://arnowelzel.de/nextcloud-talk-mit-coturn-und-eigenem-signaling-server)
-
 * [Carsten Rieger - Nextcloud mit einem eigenen coturn-Server](https://www.c-rieger.de/nextcloud-und-coturn/)
-
 * [Carsten Rieger- High Performance Backend (Talk-App und Signaling-Server)](https://www.c-rieger.de/nextcloud-high-performance-backend-talk-app-und-signaling-server/)
-
 * [Talk vs Talk mit High Performance Backend](https://www.hosting.de/blog/talk-vs-talk-mit-hpb/)
 
 
