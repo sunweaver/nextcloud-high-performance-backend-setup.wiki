@@ -15,6 +15,7 @@ Hier finden Sie eine zusammenstellung von Beschreibungen und Installations Anlei
 * [Nextcloud Talk Api](https://nextcloud-talk.readthedocs.io/en/latest/)
 * [Apfelcast Talk Messenger & STUN/TURN Server Installation ](https://www.youtube.com/watch?v=gQFDKmmorOU)
 * [Schulportal Hessen per Saml an die Nextcloud anbinden](https://support.schulportal.hessen.de/knowledgebase.php?article=1157)
+* [Benchmark Test Talk Videokonferenz](https://decatec.de/home-server/nextcloud-talk-mit-eigenem-signaling-server-high-performance-backend/#BenchmarkTest)
 
 
 ## Installationsbeschreibungen:
