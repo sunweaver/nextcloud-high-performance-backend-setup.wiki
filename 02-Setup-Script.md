@@ -3,11 +3,11 @@
 Seite muss überarbeitet werden (Ports und Links im Script haben sich geändert)
 
 Sie laden die Datei des Installationscripts mit _„wget“_ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
-`wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.1.1.zip`<br>
-`unzip nextcloud-high-performance-backend-setup-1.1.1.zip`
+`wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.zip`<br>
+`unzip nextcloud-high-performance-backend-setup-1.2.zip`
 
 Danach wechseln Sie in den Ordner:<br>
-`cd nextcloud-high-performance-backend-setup-1.1.1`
+`cd nextcloud-high-performance-backend-setup-1.2`
 
 Mit `ls -lh` sollten Sie folgende Ansicht erhalten:<br>
 
