@@ -7,7 +7,7 @@ Wenn Sie die Daten in die Maske eingegeben haben, prüft die Seite die Einstellu
 
 
 ## Collabora Office
-Eintragen der Url für den Collabora-Server. Im Bsp war das "nc-workhorse.example.org"
+Eintragen der Url für den Collabora-Server. Im Bsp war das "https://nc-workhorse.example.org/collabora"
 
 ![collarbora_01](https://user-images.githubusercontent.com/109531545/205364655-cfecf105-1051-4779-9de8-67541b61b975.png)
 
