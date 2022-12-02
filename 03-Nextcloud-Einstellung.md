@@ -15,13 +15,14 @@ Eintragen der Url für den Collabora-Server. Im Bsp war das "https://nc-workhors
 
 
 Wählen Sie auf der gleichen Seite noch aus, ob Sie als Vorgabe ODF-Dateiformate (.odt, .odp, .ods, .odg) oder OOXML-Dateiformate (.docx, .pptx, .xlsx, (.odg)) als Format beim Erstellen von Dokumenten/Präsentationen/Tabellen/Diagrammen benutzen möchten. Wir würden Ihnen hier die Standardeinstellung (ODF) empfehlen.
+![collarbora_03](https://user-images.githubusercontent.com/109531545/205365893-6d0c9ade-4c9e-4797-a7a3-21be72316959.png)
 
 ![collarbora_02](https://user-images.githubusercontent.com/109531545/205364696-3caf5d0d-50a6-4e31-801d-18912e72d2e1.png)
 
 
 Hier können Sie eigene Schriften hochladen die Sie späterin Collabora Office verwenden wollen. Die Mts-Corefonts mit Arial, Times u.s.w sind aber durch das Script schon vorinstalliert.
 
-![collarbora_03](https://user-images.githubusercontent.com/109531545/205364908-ba165f67-1cd0-4065-89b0-229c12c8ea46.png)
+
 
 
 
