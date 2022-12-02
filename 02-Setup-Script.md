@@ -33,14 +33,18 @@ In unserem Bsp. hier ist das die Domain _„dc_talk.examleserver.de“_:<br>
 ![04hpbsetup](https://user-images.githubusercontent.com/109531545/205351795-e78f4019-cdda-404e-af60-6d090fcf77aa.png)
 
 Hier gibt einem das Script die Möglichkeit den Speicherort für die jetzt erzeugten Keys selbst nochmal anzupassen. Standarmäßig wird die Datei in dem Scriptverzeichnis als _„nextcloud-hpb.secrets“_ angelegt.<br>
-<img width="495" alt="05" src="https://user-images.githubusercontent.com/109531545/182040434-a8cc3019-d072-4534-b009-8cc9aa46a452.PNG">
+
+![05hpbsetup](https://user-images.githubusercontent.com/109531545/205352605-8cbf04cb-36e3-41f4-91b9-bb2ddd770c1a.png)
+
 
 Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingebe,n damit der Server ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in Dovecot konfiguriert werden kann:<br>
 - E-Mail-Adresse
-- Mailserver (in Arbeit)
-- Benutzername (in Arbeit)
-- Passwort (in Arbeit)
-<img width="495" alt="06" src="https://user-images.githubusercontent.com/109531545/182040472-a6111ebe-1c6f-4183-a075-1ef914a32dac.PNG">
+- Mailserver
+- Benutzername
+- Passwort 
+
+![06hpbsetup](https://user-images.githubusercontent.com/109531545/205352762-b47b3e14-95b5-46df-ace8-e4644f7ed673.png)
+
 
 Im folgenden Dialog bestätigen Sie bitte das Let's Encrypt-Zertifikat. Dies ist nötig, damit Ihre Nextcloud-Instanz und der Server verschlüsselt kommunizieren können:<br>
 <img width="495" alt="07" src="https://user-images.githubusercontent.com/109531545/182040514-13f09fc2-a795-4805-b688-1064de67ff18.PNG">
