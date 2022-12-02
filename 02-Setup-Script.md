@@ -21,17 +21,18 @@ Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie de
 
 ![02hpbsetup](https://user-images.githubusercontent.com/109531545/205351477-c24379c9-07e4-43d5-ad5b-389452689723.png)
 
-
-
 <br>
-<br>
-In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma wie hier im Dialog dargestellt.<br>
+In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma wie h
+![04hpbsetup](https://user-images.githubusercontent.com/109531545/205351795-e78f4019-cdda-404e-af60-6d090fcf77aa.png)
+ier im Dialog dargestellt.<br>
 In unserem Bsp. hier sind das die Domains _„nextcloud.domain01.org, nextcloud.domain02.org“_:<br>
-<img width="495" alt="03" src="https://user-images.githubusercontent.com/109531545/182040353-fa6f92c3-a521-4d51-ba11-728ec671fc35.PNG">
+
+![03hpbsetup](https://user-images.githubusercontent.com/109531545/205351639-410b5bec-b050-4938-b592-32871f61e25c.png)
 
 Im folgenden Dialog müssen Sie die Domain des Servers eingeben, auf dem das Script aufgeführt wird. Für diese Domain wird dann später von dem Script ein Lets Encrypt-Zertifikat erstellt, damit die ganze Kommunikation zwischen Nextcloud und dem Server verschlüsselt abläuft.<br>
 In unserem Bsp. hier ist das die Domain _„dc_talk.examleserver.de“_:<br>
-<img width="495" alt="04" src="https://user-images.githubusercontent.com/109531545/182040413-d94ec01c-d716-4a47-a55d-532f5e80baf2.PNG">
+
+
 
 Hier gibt einem das Script die Möglichkeit den Speicherort für die jetzt erzeugten Keys selbst nochmal anzupassen. Standarmäßig wird die Datei in dem Scriptverzeichnis als _„nextcloud-hpb.secrets“_ angelegt.<br>
 <img width="495" alt="05" src="https://user-images.githubusercontent.com/109531545/182040434-a8cc3019-d072-4534-b009-8cc9aa46a452.PNG">
