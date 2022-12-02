@@ -45,6 +45,17 @@ Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingebe,n damit der 
 
 ![06hpbsetup](https://user-images.githubusercontent.com/109531545/205352762-b47b3e14-95b5-46df-ace8-e4644f7ed673.png)
 
+![07hpbsetup](https://user-images.githubusercontent.com/109531545/205352952-bfb3a480-f1f6-4024-aaf4-e8592bef1118.png)
+
+![08hpbsetup](https://user-images.githubusercontent.com/109531545/205352985-197f0a52-e4c0-41f3-b7d3-bf908001a9da.png)
+
+![09hpbsetup](https://user-images.githubusercontent.com/109531545/205353015-f04a2c6b-7d68-4383-bd9e-55a44298ecd5.png)
+
+![10hpbsetup](https://user-images.githubusercontent.com/109531545/205353164-a2fd3ebf-6455-438f-9333-468999c72ae9.png)
+
+
+
+
 
 Im folgenden Dialog bestätigen Sie bitte das Let's Encrypt-Zertifikat. Dies ist nötig, damit Ihre Nextcloud-Instanz und der Server verschlüsselt kommunizieren können:<br>
 <img width="495" alt="07" src="https://user-images.githubusercontent.com/109531545/182040514-13f09fc2-a795-4805-b688-1064de67ff18.PNG">
