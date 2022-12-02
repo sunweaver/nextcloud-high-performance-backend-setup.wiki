@@ -1,7 +1,7 @@
 ## Talk und High Performance Backend
 Wenn Sie die Daten in die Maske eingegeben haben, prüft die Seite die Einstellungen und zeigt Ihnen hinter dem Eingabekasten einen grünen Hacken, wenn der Server erreichbar und korrekt konfiguriert ist.
 
-![config_talk01](https://user-images.githubusercontent.com/109531545/205364615-efd846cb-9063-4ce0-80ce-512e1aeb2fc8.png)
+
 
 
 
@@ -14,6 +14,7 @@ Eintragen der Url für den Collabora-Server. Im Bsp war das "nc-workhorse.exampl
 
 
 Wählen Sie auf der gleichen Seite noch aus, ob Sie als Vorgabe ODF-Dateiformate (.odt, .odp, .ods, .odg) oder OOXML-Dateiformate (.docx, .pptx, .xlsx, (.odg)) als Format beim Erstellen von Dokumenten/Präsentationen/Tabellen/Diagrammen benutzen möchten. Wir würden Ihnen hier die Standardeinstellung (ODF) empfehlen.
+![config_talk01](https://user-images.githubusercontent.com/109531545/205365160-37780d6d-aba1-41cb-aae0-19f1fffed2de.png)
 
 ![collarbora_02](https://user-images.githubusercontent.com/109531545/205364696-3caf5d0d-50a6-4e31-801d-18912e72d2e1.png)
 
