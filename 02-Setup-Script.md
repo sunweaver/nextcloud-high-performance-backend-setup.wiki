@@ -11,7 +11,7 @@ Danach wechseln Sie in den Ordner:<br>
 
 Mit `ls -lh` sollten Sie folgende Ansicht erhalten:<br>
 
-<img width="495" alt="01" src="https://user-images.githubusercontent.com/109531545/182040110-035209ea-5766-4699-94aa-26739e5b2fac.PNG">
+![01hpbsetup](https://user-images.githubusercontent.com/109531545/205351356-890d3883-df9f-4c8b-ba0d-6fbc96d3ee95.png)
 
 
 Starten Sie die Installation mit dem Befehl<br>
@@ -20,6 +20,7 @@ Starten Sie die Installation mit dem Befehl<br>
 Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie den Talk-Server und Collabora Office installieren wollen oder jeweils nur das eine oder andere. Dies kann in größeren Umgebungen Sinn machen. Wir empfehlen hier erstmal beides auf einem Server zu installieren<br>
 
 <img width="495" alt="02" src="https://user-images.githubusercontent.com/109531545/183246730-aa92a07a-006d-43f0-9024-67ebe56a12e6.PNG">
+
 
 <br>
 <br>
