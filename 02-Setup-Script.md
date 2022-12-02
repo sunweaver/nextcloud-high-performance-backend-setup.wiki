@@ -1,6 +1,6 @@
 ## Installation
 
-Sie laden die Datei des Installationscripts mit _„wget“_ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
+Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
 `wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.zip`<br>
 `unzip nextcloud-high-performance-backend-setup-1.2.zip`
 
@@ -21,12 +21,12 @@ Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie de
 
 <br>
 In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma wie hier im Dialog dargestellt.<br>
-In unserem Bsp. hier sind das die Domains _„nextcloud.domain01.org, nextcloud.domain02.org“_:<br>
+In unserem Bsp. hier sind das die Domains „nextcloud.domain01.org, nextcloud.domain02.org“:<br>
 
 ![03hpbsetup](https://user-images.githubusercontent.com/109531545/205351639-410b5bec-b050-4938-b592-32871f61e25c.png)
 
 Im folgenden Dialog müssen Sie die Domain des Servers eingeben, auf dem das Script aufgeführt wird. Für diese Domain wird dann später von dem Script ein Lets Encrypt-Zertifikat erstellt, damit die ganze Kommunikation zwischen Nextcloud und dem Server verschlüsselt abläuft.<br>
-In unserem Bsp. hier ist das die Domain _„dc_talk.examleserver.de“_:<br>
+In unserem Bsp. hier ist das die Domain _„nc-workhorse.examle.org“_:<br>
 
 ![04hpbsetup](https://user-images.githubusercontent.com/109531545/205351795-e78f4019-cdda-404e-af60-6d090fcf77aa.png)
 
@@ -35,11 +35,15 @@ Hier gibt einem das Script die Möglichkeit den Speicherort für die jetzt erzeu
 ![05hpbsetup](https://user-images.githubusercontent.com/109531545/205352605-8cbf04cb-36e3-41f4-91b9-bb2ddd770c1a.png)
 
 
-Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingebe,n damit der Server ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in Dovecot konfiguriert werden kann:<br>
-- E-Mail-Adresse
-- Mailserver
+Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingeben, damit der Server ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in Dovecot konfiguriert werden kann:<br>
+
+- E-Mail-Adresse (für Lets Encypt)
+
+Smarthost Daten Mailserver:
+- Passwort
 - Benutzername
-- Passwort 
+- Mailserver
+- Port 
 
 ![06hpbsetup](https://user-images.githubusercontent.com/109531545/205352762-b47b3e14-95b5-46df-ace8-e4644f7ed673.png)
 
@@ -53,8 +57,6 @@ Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingebe,n damit der 
 
 
 
-
-
 Im folgenden Dialog bestätigen Sie bitte das Let's Encrypt-Zertifikat. Dies ist nötig, damit Ihre Nextcloud-Instanz und der Server verschlüsselt kommunizieren können:<br>
 
 ![11hpbsetup](https://user-images.githubusercontent.com/109531545/205353484-4883b6b5-548b-4c9d-9f2d-671893e90e0c.png)
@@ -64,12 +66,12 @@ Im folgenden Dialog können Sie den SSH-Zugang deaktivieren. Standardmäßig wü
 
 ![12hpbsetup](https://user-images.githubusercontent.com/109531545/205353627-e8bdb6b7-a5fe-4435-bc1a-1220833c3392.png)
 
-Falls wir irgendwann ein Debia nPAket anbieten könnte man hier auswähle ob das Paket installiert wird oder alles aus den Quellen erstellt wird.
+Falls wir irgendwann ein DebiaA Paket anbieten könnte man hier Auswähle ob das Paket installiert wird oder das alles aus den Quellen erstellt wird. Hier bitte einfach weiter klicken.
 
 ![13hpbsetup](https://user-images.githubusercontent.com/109531545/205353928-4b0a6c6e-5dff-42ef-8923-887dc4a692c1.png)
 
 
-Jetzt läuft das Script durch, konfiguriert und installiert alles automatisch. Sie erhalten wenn alles durchgelaufen ist eine Zusammenfassung mit allen Daten, die Sie für die Nextcloud-Konfiguration benötigen. Diese Konfiguration ist auch in dem Skript-Ordner unter _„nextcloud-hpb.secrets“_ abgespeichert.
+Jetzt läuft das Script durch, konfiguriert und installiert alles automatisch. Sie erhalten wenn alles durchgelaufen ist eine Zusammenfassung mit allen Daten.
 
 ![14hpbsetup](https://user-images.githubusercontent.com/109531545/205353998-2f9436ed-99ad-4a13-b154-4c40449726bc.png)
 
