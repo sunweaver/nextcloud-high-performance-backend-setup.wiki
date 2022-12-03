@@ -1,3 +1,11 @@
+## Nextcloud Erweiterungen Talk und Office 
+Als erstes müssen wir die beiden Apps für das Talk Modul sowie das Nexxtcloud Office in der Nextcloud installieren. Dafür gehen sie bitte oben rechts über Ihr Profilbild in den Bereich Apps. dort finden Sie unter App-Pakete unter Hub-Paket die beiden Apps die Sie hier aktivieren müssen. Danach finden Sie dann auch die passende Konfigurationseinstellungen im Adminstrations Berreich wie wir unten beschriebne haben.
+ 
+![Talk_collabora_appstore](https://user-images.githubusercontent.com/109531545/205451700-f0384427-30cd-4f66-9f2b-c496f45ae7df.png)
+
+
+
+
 ## Talk und High Performance Backend
 Wenn Sie die Daten in die Maske eingegeben haben, prüft die Seite die Einstellungen und zeigt Ihnen hinter dem Eingabekasten einen grünen Hacken, wenn der Server erreichbar und korrekt konfiguriert ist.
 
