@@ -6,6 +6,8 @@ Wenn Sie die Daten in die Maske eingegeben haben, prüft die Seite die Einstellu
 
 ## Collabora Office
 
+Als erstes müssen Sie aus dem Nextcloud Store das [Nextcloud Office Paket](https://apps.nextcloud.com/apps/richdocuments) installieren. Danach finden Sie im Einstelungsmenü den Punkt Office wo Sie dann die Url ihren Servers eintrage nmüssen.
+
 
 Eintragen der Url für den Collabora-Server. Im Bsp war das "https://nc-workhorse.example.org/collabora"
 
