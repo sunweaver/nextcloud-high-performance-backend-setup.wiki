@@ -22,7 +22,16 @@ Alle diese Partner haben aber meist Einschränkungen (Apps, Serverleistung, Benu
 Auf Folgendes sollten Sie achten, damit Sie das Script in einer gemanagten Nextcloud verwenden können:
 
 * Admin-Zugang
-* Auswahl der App aus dem Appstore 
+* Auswahl der App aus dem Appstore
+
+Wer gern selbst eine Nextcloud hosten möchte kann dies bei jedem Provider mit Linux System tätigen. Der sichere Betrieb ist aber nicht ganz ohne weiteres KnowHow zu leisten. Daher möchte ich hier gern hier Exemplarisch Herr Carsten Rieger nennen der viel Howtos auf seiner Webseite zum Nextcloud Betrieb anbietet. Einen komplett Service erhalten Sie natürlich auch bei der [Nextcloud GmbH](https://nextcloud.com/pricing/)
+
+* [Carsten Rieger](https://www.c-rieger.de/aktualisierungen/) (Viele Anleitungen und Howtos sowie Service)
+* [Decatec](https://decatec.de) (Viele Anleitungen und Howtos sowie Service)
+* [Apfelcast](https://www.youtube.com/@apfelcast/playlists) (Viele Video Anleitungen und Howtos sowie Service)
+
+
+
 
 ## Server
 Als Server, auf dem das Script ausgeführt wird und mit dem dann später die Dienste des Talk-Servers sowie des Nextcloud Offices angeboten werden, müssen Sie ein frisches Debian 11 auf einen eigenen Server installieren. Der Server sollte am besten in einem Rechenzentrum mit guter Anbindung stehen, da ja die Videostreams von dort zu den Teilnehmern verteilt werden. 
