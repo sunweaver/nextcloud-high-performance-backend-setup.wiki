@@ -30,6 +30,10 @@ Wer gern selbst eine Nextcloud hosten möchte kann dies bei jedem Provider mit L
 * [Decatec](https://decatec.de) (Viele Anleitungen und Howtos sowie Service)
 * [Apfelcast](https://www.youtube.com/@apfelcast/playlists) (Viele Video Anleitungen und Howtos sowie Service)
 
+Möchte man z.B das Talk Modul ohne eigenen HPB server betreiben kann man sehr einfach aus dem Talk Modul ein Konto bei der Struktur AG erstellen. Das ist die Firma die hinter dem Talk Modul steckt und bietet auch selbst Pakete in verschieden Größen an.
+
+[Spreed --> zuständig Herr Brain Krause](https://www.spreed.eu/de/contact-nextcloud-talk-high-performance-backend/)
+
 
 
 
