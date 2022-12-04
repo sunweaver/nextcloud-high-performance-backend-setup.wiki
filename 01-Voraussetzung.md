@@ -24,7 +24,7 @@ Auf Folgendes sollten Sie achten, damit Sie das Script in einer gemanagten Nextc
 * Admin-Zugang
 * Auswahl der App aus dem Appstore
 
-Wer gern selbst eine Nextcloud hosten möchte kann dies bei jedem Provider mit Linux System tätigen. Der sichere Betrieb ist aber nicht ganz ohne weiteres KnowHow zu leisten. Daher möchte ich hier gern hier Exemplarisch Herr Carsten Rieger nennen der viel Howtos auf seiner Webseite zum Nextcloud Betrieb anbietet. Einen komplett Service erhalten Sie natürlich auch bei der [Nextcloud GmbH](https://nextcloud.com/pricing/)
+Wer gern selbst eine Nextcloud hosten möchte kann dies bei jedem Provider mit Linux System tätigen. Der sichere Betrieb ist aber nicht ganz ohne weiteres KnowHow zu leisten. Daher möchte ich hier gern exemplarisch ein paar Dienstleister nennen die viel Howtos auf ihren Webseiten zum Nextcloud sowie Service anbietet. Einen komplett Service erhalten Sie natürlich auch bei der [Nextcloud GmbH](https://nextcloud.com/pricing/)
 
 * [Carsten Rieger](https://www.c-rieger.de/aktualisierungen/) (Viele Anleitungen und Howtos sowie Service)
 * [Decatec](https://decatec.de) (Viele Anleitungen und Howtos sowie Service)
