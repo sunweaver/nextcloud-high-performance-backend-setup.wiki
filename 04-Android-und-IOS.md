@@ -1,4 +1,4 @@
-für Android und IOS gibt es passende Apps. Bitte installierne Sie Die nextcloud APP um aufdie Date nder Nextcloud zuzugreifen. Für das Talk Modul installieren Sie die Talk APP die für Videokonferenzen oder als Massenger benutzt werden kann. 
+für Android und IOS gibt es passende Apps. Bitte installieren Sie die Nextcloud APP um auf die Daten ihrer Nextcloud zuzugreifen. Für das Talk Modul installieren Sie die Talk APP die für Videokonferenzen oder als Massenger benutzt werden kann. 
 
 [Android App Store](https://play.google.com/store/search?q=nextcloud&c=apps&hl=de&gl=de)
 
