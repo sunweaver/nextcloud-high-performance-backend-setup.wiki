@@ -65,7 +65,7 @@ Mir ist dabei immer wichtig, dass die Server (virtuell oder physisch) folgende E
 
 ## Subdoamin
 
-Für den Server vergeben Sie bitte eine Subdomain. In unserem Bsp. Nc-workhorse.example.org ist nc-workhorse die Subdomain, unter der die Dienste später für die Nextcloud angeboten werden. Bitte vergeben Sie die Subdomain einen Tag früher, damit die Domain auch in allen Nameservern bekannt ist und das Let's Encrypt-Zertifikat richtig vergeben werden kann. 
+Für den Server vergeben Sie bitte eine Subdomain. In unserem Bsp. _nc-workhorse.example.org_ ist _nc-workhorse_ die Subdomain, unter der die Dienste später für die Nextcloud angeboten werden. Bitte vergeben Sie die Subdomain einen Tag früher, damit die Domain auch in allen Nameservern bekannt ist und das Let's Encrypt-Zertifikat richtig vergeben werden kann. 
 
 Sie können das bei allen Hostern über die Webseite eingeben, Bei Hetzner können Sie z.B. in der KonsoleH eigene DNS-Namen vergeben.
 
