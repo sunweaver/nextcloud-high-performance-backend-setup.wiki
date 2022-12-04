@@ -7,7 +7,7 @@ Sie benötigen:
 * einen Email-Account
 
 ## Nextcloud
-Eine Nextcloud können Sie entweder selbst hosten oder sich einfach bei einem Anbieter eine gemanagte mieten. Wichtig ist hier, dass Sie einen Anbieter wählen, bei dem Sie auch Zugang zu dem Admin User haben. Ich empfehle hier immer gern die Storage-Boxen von Hetzner. 
+Eine Nextcloud können Sie entweder selbst hosten oder sich einfach bei einem Anbieter eine gemanagte mieten. Wichtig ist hier, dass Sie einen Anbieter wählen, bei dem Sie auch Zugang zu dem Admin User haben. Ich empfehle hier immer gern die Storage-Share von Hetzner. 
 
 https://www.hetzner.com/de/storage/storage-share
 
