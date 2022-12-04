@@ -35,7 +35,7 @@ Hier gibt einem das Script die Möglichkeit den Speicherort für die jetzt erzeu
 ![05hpbsetup](https://user-images.githubusercontent.com/109531545/205352605-8cbf04cb-36e3-41f4-91b9-bb2ddd770c1a.png)
 
 
-Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingeben, damit der Server ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in Dovecot konfiguriert werden kann:<br>
+Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingeben, damit der Server ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in _msmtp_ konfiguriert werden kann:<br>
 
 - E-Mail-Adresse (für Lets Encypt)
 
