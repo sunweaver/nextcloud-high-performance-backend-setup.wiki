@@ -7,7 +7,7 @@ Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis au
 Danach wechseln Sie in den Ordner:<br>
 `cd nextcloud-high-performance-backend-setup-1.2`
 
-Mit `ls -lh` sollten Sie folgende Ansicht erhalten:<br>
+Mit `ls -lha` sollten Sie folgende Ansicht erhalten:<br>
 
 ![01hpbsetup](https://user-images.githubusercontent.com/109531545/205351356-890d3883-df9f-4c8b-ba0d-6fbc96d3ee95.png)
 
@@ -66,7 +66,7 @@ Im folgenden Dialog können Sie den SSH-Zugang deaktivieren. Standardmäßig wü
 
 ![12hpbsetup](https://user-images.githubusercontent.com/109531545/205353627-e8bdb6b7-a5fe-4435-bc1a-1220833c3392.png)
 
-Falls wir irgendwann ein DebiaA Paket anbieten könnte man hier Auswähle ob das Paket installiert wird oder das alles aus den Quellen erstellt wird. Hier bitte einfach weiter klicken.
+Falls wir irgendwann ein Debian Paket anbieten könnte man hier Auswähle ob das Paket installiert wird oder das alles aus den Quellen erstellt wird. Hier bitte einfach weiter klicken.
 
 ![13hpbsetup](https://user-images.githubusercontent.com/109531545/205353928-4b0a6c6e-5dff-42ef-8923-887dc4a692c1.png)
 
