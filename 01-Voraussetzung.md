@@ -67,3 +67,5 @@ Bitte notieren Sie sich für das Sript folgende Daten:
 * Smtp-Server
 * Username
 * Passwort
+
+Wenn Sie alle Daten zusammenhaben können Sie jetzt mit dem[Easy Setup Script weiter fortfahren :-)](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/02-Setup-Script)
