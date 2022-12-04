@@ -45,7 +45,10 @@ Smarthost Daten Mailserver:
 - Mailserver
 - Port 
 
-![06hpbsetup](https://user-images.githubusercontent.com/109531545/205352762-b47b3e14-95b5-46df-ace8-e4644f7ed673.png
+
+Hier geben Sie jetzt die Email Adresse ein an die das System dann die Nachrichten schickt. Diese Email Adresse wird auch bei Let's Encrypt  hinterlegt.
+
+![06hpbsetup](https://user-images.githubusercontent.com/109531545/205352762-b47b3e14-95b5-46df-ace8-e4644f7ed673.png)
 
 Hier geben Sei jetzt das Passwort von dem Smtp Account ein über die das Sytem die Emailsversenden soll.
 
