@@ -1,3 +1,6 @@
+Text fehlt noch !!!!!
+
+
 **Beispiel-Anwendungs-Szenario:**
 
 Nextcloud mit Videokonferenz (Talk) und Anbindung an das Schulportal Hessen finanziert von Förderverein der jeweiligen Schule
