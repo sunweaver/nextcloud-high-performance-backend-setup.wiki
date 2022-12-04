@@ -25,6 +25,30 @@ Auf Folgendes sollten Sie achten, damit Sie das Script in einer gemanagten Nextc
 * Auswahl der App aus dem Appstore 
 
 ## Server
+Als Server, auf dem das Script ausgeführt wird und mit dem dann später die Dienste des Talk-Servers sowie des Nextcloud Offices angeboten werden, müssen Sie ein frisches Debian 11 auf einen eigenen Server installieren. Der Server sollte am besten in einem Rechenzentrum mit guter Anbindung stehen, da ja die Videostreams von dort zu den Teilnehmern verteilt werden. 
+
+Die Belastung eines solchen Servers kann sehr unterschiedlich sein. Eine Schule hat da ein ganz anderes Benutzerverhalten als z.B eine Firma. Auch braucht man in den Sommerferien nur einen minimalen Betrieb. Sollte die Pandemie alle noch einmal ins Homeschooling und Homeoffice treiben, braucht man dementsprechend mehr Rechenleistung. Daher empfehle ich hier virtuelle Server, die man je nach Szenario an die Last anpassen kann. Dadurch lassen sich die Betriebskosten extrem günstig gestalten. Es lassen sich die Server aber auch leicht klonen, so dass man die Infrastruktur immer leicht anpassen kann. 
+
+Dazu möchte ich hier exemplarisch z.B. auf die Cloud Server von Hetzner verweisen:
+https://www.hetzner.com/de/cloud
+
+Sie können dort mit einem CX21 starten. Falls das nicht ausreicht, kann man jederzeit die Leistungsklasse ändern (z.B. CPX51 bis max. CCX62) oder die Server klonen. Bitte achten Sie dabei darauf, dass Sie nur den Ram und die Cpu-Leistung verändern und die Festplattengröße (z.B. auf 40GB) belassen. Wird die Festplatte auf den größeren Tarif skaliert, können Sie nicht mehr in den kleineren Tarif wechseln. 
+
+Alternativ zu Hetzner können Sie natürlich andere Anbieter wie Strato, 1und1, u.s.w. verwenden. 
+
+Mir ist dabei immer wichtig, dass die Server (virtuell oder physisch) folgende Eigenschaften mitbringen:
+* monatlich kündbar
+* SSH-Zugang
+* Server-Konsole-Zugang
+* deutscher Standort mit deutscher Mutterfirma
+* frei skalierbare Hardware
+* Backup (mind. 7 Tage)
+* Snapshot
+* Debian 11
+* Firewall vom Anbieter
+
+
+
 
 ## Subdoamin
 
