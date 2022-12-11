@@ -29,7 +29,7 @@ Wählen Sie auf der gleichen Seite noch aus, ob Sie als Vorgabe ODF-Dateiformate
 
 
 
-Hier können Sie eigene Schriften hochladen die Sie später in Collabora Office verwenden wollen. Die Mts-Corefonts mit Arial, Times u.s.w sind aber durch das Script schon vorinstalliert. Diese Funktion integrieren wir als multidomain aber erst in Version 1.3 des Scripts.
+Hier können Sie eigene Schriften hochladen die Sie später in Collabora Office verwenden wollen. Die Mts-Corefonts mit Arial, Times u.s.w sind aber durch das Script schon vorinstalliert. Diese Funktion funktioniert erst ab Nextcloud Hub3 (NC 25)
 
 ![collarbora_03 okularb](https://user-images.githubusercontent.com/109531545/205450450-75aeeeb1-955e-407f-9f15-324045715208.png)
 
