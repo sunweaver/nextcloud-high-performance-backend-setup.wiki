@@ -1,11 +1,11 @@
 ## Installation
 
 Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
-`wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.1.zip`<br>
-`unzip nextcloud-high-performance-backend-setup-1.2.1.zip`
+`wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.2.zip`<br>
+`unzip nextcloud-high-performance-backend-setup-1.2.2.zip`
 
 Danach wechseln Sie in den Ordner:<br>
-`cd nextcloud-high-performance-backend-setup-1.2.1`
+`cd nextcloud-high-performance-backend-setup-1.2.2`
 
 Mit `ls -lha` sollten Sie folgende Ansicht erhalten:<br>
 
