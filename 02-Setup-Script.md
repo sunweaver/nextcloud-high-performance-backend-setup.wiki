@@ -11,9 +11,11 @@ Mit `ls -lha` sollten Sie folgende Ansicht erhalten:<br>
 
 ![01hpbsetup](https://user-images.githubusercontent.com/109531545/205351356-890d3883-df9f-4c8b-ba0d-6fbc96d3ee95.png)
 
+Wechseln Sie zum Root User<br>
+sudo su
 
 Starten Sie die Installation mit dem Befehl<br>
-`./setup-nextcloud-hpb.sh`
+`sudo ./setup-nextcloud-hpb.sh`
 
 Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie den Talk-Server und Collabora Office installieren wollen oder jeweils nur das eine oder andere. Dies kann in größeren Umgebungen Sinn machen. Wir empfehlen hier erstmal beides auf einem Server zu installieren<br>
 
