@@ -14,8 +14,8 @@ Mit `ls -lha` sollten Sie folgende Ansicht erhalten:<br>
 
 ![01hpbsetup](https://user-images.githubusercontent.com/109531545/205351356-890d3883-df9f-4c8b-ba0d-6fbc96d3ee95.png)
 
-Wechseln Sie zum Root User<br>
-`sudo su`
+Wechseln Sie zum Root User:<br>
+`su root`
 
 Starten Sie die Installation mit dem Befehl<br>
 `sudo ./setup-nextcloud-hpb.sh`
