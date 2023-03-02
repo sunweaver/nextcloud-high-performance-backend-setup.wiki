@@ -1,5 +1,8 @@
 ## Installation
 
+Installierne Sie noch folgende Pakete:
+`apt install openssh-server unzip wget sudo`
+
 Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
 `wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.3.zip`<br>
 `unzip nextcloud-high-performance-backend-setup-1.2.3.zip`
