@@ -1,6 +1,6 @@
 ## Installation
 
-Installierne Sie noch folgende Pakete:
+Installierne Sie noch folgende Pakete:<br>
 `apt install openssh-server unzip wget sudo`
 
 Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
