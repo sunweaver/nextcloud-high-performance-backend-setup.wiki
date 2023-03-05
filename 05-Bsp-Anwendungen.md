@@ -12,7 +12,7 @@ Eine Nextcloud für eine Grundschule oder eine kleinere Schule kann man z.B. bei
 
 Dies ist ohne Probleme vom Förderverein der Schule finanzierbar!
 
-Wenn die Cloud dann noch per „SAML“ am Schulportal angebunden ist hat die Schule eine einheitliche Arbeitsplattform für Lehrer und Schüler die DSVGo Konform ist. Da die Schulen die Schüler im Schulportal Pflegen sind diese auch gleich in der Cloud mit angelegt. Lehrer können über die Plattform sogar ihre Notenlisten austauschen ohne das Sie ein Datenschutz Problem haben, da ja die Schule die Cloud selbst bei dem Dienstleister mietet. Mit dem Talk Plugin stehen der ganzen Schulgemeinde eine Videokonferenzlösung und ein Schul-Messenger zur Verfügung. So kann man auch ohne großen Aufwand und Kosten der Schule eine Cloud zur Verfügung stellen die auch ohne Fördertöpfe langfristig verfügbar ist.
+Wenn die Cloud dann noch per „SAML“ am Schulportal angebunden ist hat die Schule eine einheitliche Arbeitsplattform für Lehrer und Schüler die DSVGo Konform ist. Da die Schulen die Schüler im Schulportal Pflegen sind diese auch gleich in der Cloud mit angelegt. Lehrer können über die Plattform sogar ihre Notenlisten austauschen ohne das Sie ein Datenschutz Problem haben, da ja die Schule die Cloud selbst bei dem Dienstleister mietet. Mit dem Talk Plugin stehen der ganzen Schulgemeinde eine Videokonferenzlösung und ein Schul-Messenger auf Web-, Android- und Ios- Basis zur Verfügung. So kann man auch ohne großen Aufwand und Kosten der Schule eine Cloud zur Verfügung stellen die auch ohne Fördertöpfe langfristig verfügbar ist.
 
 
 
