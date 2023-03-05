@@ -18,4 +18,4 @@ Wenn die Cloud dann noch per „SAML“ am Schulportal angebunden ist hat die Sc
 
 Eine komplett Wartungsfreie Nextcloud bekommen Sie natürlich bei der Nextcloud selbst. Da erhalten Sie als Schule auch rabattierte Edu Tarifen.
 
-Medienzenrum in Wiesbaden hat die Nextcloud per Saml an das Schulportal angeschlossen. Nextcloud Talk wird hier als Schul Messanger benutzt.
+
