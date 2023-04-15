@@ -2,11 +2,11 @@ To extend a Nextcloud using the script with the Collabora Office and the High Pe
 
 You need:
 
-a Nextcloud with admin user
-A server with a publicly accessible IP! (not for systems behind a firewall or NAT with a private address)
-a server running Debian 11 running the script
-a subdomain for the server
-an email account
+* a Nextcloud with admin user
+* A server with a publicly accessible IP! (not for systems behind a firewall or NAT with a private address)
+* a server running Debian 11 running the script
+* a subdomain for the server
+* an email account
 
 ## Nextcloud
 You can either host a Nextcloud yourself or simply rent a managed one from a provider. It is important here that you choose a provider where you also have access to the admin user. I always like to recommend the Hetzner storage share.
@@ -47,15 +47,15 @@ As an alternative to Hetzner, you can of course use other providers such as Stra
 
 It is always important to me that the servers (virtual or physical) have the following properties:
 
-monthly cancellable
-SSH access
-Server Console Access
-German location with German parent company
-freely scalable hardware
-Backup (at least 7 days)
-Snapshot
-Debian 11
-Vendor firewall
+* monthly cancellable
+* SSH access
+* Server Console Access
+* German location with German parent company
+* freely scalable hardware
+* Backup (at least 7 days)
+* Snapshot
+* Debian 11
+* Vendor firewall
 
 ## The subdomain
 Please assign a subdomain for the server. In our example nc-workhorse.example.org, nc-workhorse is the subdomain under which the services will later be offered for the Nextcloud. Please assign the subdomain one day earlier so that the domain is also known in all name servers and the Let's Encrypt certificate can be assigned correctly.
