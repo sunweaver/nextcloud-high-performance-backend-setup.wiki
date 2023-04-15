@@ -29,7 +29,7 @@ If you would like to host a Nextcloud yourself, you can do this with any provide
 
 [Carsten Rieger](https://www.c-rieger.de/aktualisierungen/) (many instructions and howtos as well as service)
 [Decatec](https://decatec.de/) (many instructions and howtos as well as service)
-[Applecast](https://www.youtube.com/@apfelcast/playlists) (many video instructions and howtos as well as service)
+[Apfelcast](https://www.youtube.com/@apfelcast/playlists) (many video instructions and howtos as well as service)
 For example, if you want to operate the Talk module without your own HPB server, you can easily create an account with Structure AG from the Talk module. This is the company behind the Talk module and also offers packages in different sizes.
 
 [Spreed --> Responsible Mr. Brain Krause](https://www.spreed.eu/de/contact-nextcloud-talk-high-performance-backend/)
