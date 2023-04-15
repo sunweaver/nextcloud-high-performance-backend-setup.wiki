@@ -56,14 +56,15 @@ Backup (at least 7 days)
 Snapshot
 Debian 11
 Vendor firewall
-The subdomain
+
+## The subdomain
 Please assign a subdomain for the server. In our example nc-workhorse.example.org, nc-workhorse is the subdomain under which the services will later be offered for the Nextcloud. Please assign the subdomain one day earlier so that the domain is also known in all name servers and the Let's Encrypt certificate can be assigned correctly.
 
 You can enter this with all hosters via the website. With Hetzner, for example, you can assign your own DNS names in the console.
 
 https://docs.hetzner.com/de/konsoleh/account-management/configuration/dnsadministration/#was-ist-die-dns-verwaltung .
 
-Email Account
+## Email Account
 The script needs an email account (smtp) through which it can send you status notifications. It is best to set up an email account (eg [it@example.org](mailto:it@example.org) ) for your server with your mail service provider. The script can only access mail providers that accept their emails via TLS. The port is adjustable.
 
 Please note the following data for the script:
