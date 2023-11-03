@@ -4,8 +4,8 @@ Installieren Sie noch folgende Pakete auf dem frisch installierten Debian Server
 `apt install openssh-server unzip wget sudo`
 
 Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
-`wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.3.zip`<br>
-`unzip 1.2.3.zip`
+`wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.4.zip`<br>
+`unzip 1.2.4.zip`
 
 Danach wechseln Sie in den Ordner:<br>
 `cd nextcloud-high-performance-backend-setup-1.2.3`
