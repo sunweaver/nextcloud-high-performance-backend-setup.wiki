@@ -8,7 +8,7 @@ Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis au
 `unzip 1.2.4.zip`
 
 Danach wechseln Sie in den Ordner:<br>
-`cd nextcloud-high-performance-backend-setup-1.2.3`
+`cd nextcloud-high-performance-backend-setup-1.2.4`
 
 Mit `ls -lha` sollten Sie folgende Ansicht erhalten:<br>
 
