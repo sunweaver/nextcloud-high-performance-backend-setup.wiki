@@ -4,7 +4,7 @@ You need:
 
 * a Nextcloud with admin user
 * A server with a publicly accessible IP! (not for systems behind a firewall or NAT with a private address)
-* a server running Debian 11 running the script
+* a server running Debian 12 running the script
 * a subdomain for the server
 * an email account
 
@@ -54,7 +54,7 @@ It is always important to me that the servers (virtual or physical) have the fol
 * freely scalable hardware
 * Backup (at least 7 days)
 * Snapshot
-* Debian 11
+* Debian 12
 * Vendor firewall
 
 ## The subdomain
