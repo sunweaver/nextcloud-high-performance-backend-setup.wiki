@@ -5,7 +5,7 @@ Installieren Sie noch folgende Pakete auf dem frisch installierten Debian Server
 
 Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
 `wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.4.zip`<br>
-`unzip 1.2.4.zip`
+`unzip 1.2.4.zip`(
 
 Danach wechseln Sie in den Ordner:<br>
 `cd nextcloud-high-performance-backend-setup-1.2.4`
@@ -96,15 +96,6 @@ Jetzt läuft das Script durch, konfiguriert und installiert alles automatisch. S
 
 ![14hpbsetup](https://user-images.githubusercontent.com/109531545/205353998-2f9436ed-99ad-4a13-b154-4c40449726bc.png)
 
-
-## Ausgabe
-
-Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein. Kopieren Sie sich die Ausgabe des Scripts da Sie die Daten jetzt in die [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
-
-![15hpbsetup](https://user-images.githubusercontent.com/109531545/205442828-43862265-6ca6-4616-bb50-7f9b8ec6930e.png)
-
-Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
-
 ### Installation mit Einstellungsdatei
 Bearbeiten Sie die `settings.sh`-Datei mit:<br>
 ```bash
@@ -119,3 +110,11 @@ Starten Sie die Installation mit dem Befehl<br>
 ```
 sudo ./setup-nextcloud-hpb.sh settings.sh
 ```
+
+## Ausgabe
+
+Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein. Kopieren Sie sich die Ausgabe des Scripts da Sie die Daten jetzt in die [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
+
+![15hpbsetup](https://user-images.githubusercontent.com/109531545/205442828-43862265-6ca6-4616-bb50-7f9b8ec6930e.png)
+
+Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
