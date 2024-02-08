@@ -102,7 +102,7 @@ Bearbeiten Sie die `settings.sh`-Datei mit:<br>
 nano settings.sh
 ```
 
-Es sind alle Einstellungsmöglichkeiten [hier](#einstellungsdatei-einstellmöglichkeiten) und in der Datei (aber auf Englisch) erklärt.
+Es sind alle Einstellungsmöglichkeiten [hier](#Einstellungen-in-der-Einstellungsdatei-erklärt) und in der Datei (aber auf Englisch) erklärt.
 
 Beenden Sie via `STRG+X` den Nano-Editor. Beachten Sie die Anweisungen am unteren Bildschirmrand.
 
@@ -118,3 +118,26 @@ Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiteru
 ![15hpbsetup](https://user-images.githubusercontent.com/109531545/205442828-43862265-6ca6-4616-bb50-7f9b8ec6930e.png)
 
 Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
+
+## Einstellungen in der Einstellungsdatei erklärt
+- `DRY_RUN`: Wenn `true`, dann wird nichts wirklich am System geändert.
+- `UNATTENDED_INSTALL`: Wenn `true`, dann werden so viele Fragen wie möglich ausgelassen. Es kann aber sein, dass (vor allem beim ersten Start) 
+- `NEXTCLOUD_SERVER_FQDNS`: Die Domain des Nextcloud-Servers. Es können hier mehrere angegeben werden, die durch Kommata getrennt werden.
+- `SERVER_FQDN`: Die Domain des High-Performance-Backend-Servers.
+- `SSL_*`: Bitte nicht verändern. Es sei denn, Sie wissen, was Sie tun (sonst Sourcecode angucken).
+- `DHPARAM_PATH`: Bitte nicht verändern. Es sei denn, Sie wissen, was Sie tun (sonst Sourcecode angucken).
+- `SHOULD_INSTALL_*`: Regelt, ob dieses Paket installiert werden soll (gilt, nur wenn `UNATTENDED_INSTALL=true`). 
+- `SIGNALING_BUILD_FROM_SOURCES`: Soll Signaling (und seine Abhängigkeiten) direkt von den Quellen gebaut werden? (Anstelle von Installation von öffentlichen Debian Repositories).
+- `LOGFILE_PATH`: Speichert den kompletten Text, der vom Skript ausgegeben wird. Das ist sehr nützlich für die Entwickler, falls Sie einen [Bugreport](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/issues/new) erstellen möchten.
+- `TMP_DIR_PATH`: In diesem Ordner werden für das Skript wichtige Dateien zwischengelagert.
+- `SECRETS_FILE_PATH`: Dateiname, wo die [Ausgabe](#Ausgabe) gespeichert werden sollen.
+- SMTP E-Mail Einstellungen:
+  - Bitte hier die mitgelieferten Daten des E-Mail-Providers eintragen! 
+  - `EMAIL_USER_ADDRESS`:  Adresse
+  - `EMAIL_USER_PASSWORD`: Password
+  - `EMAIL_USER_USERNAME`: Benutzername (Meistens auch E-Mail-Adresse)
+  - `EMAIL_SERVER_HOST`: Domain des Mailserver
+  - `#EMAIL_SERVER_PORT`: Meistens 25 oder 587
+- `#DISABLE_SSH_SERVER`: Soll der SSH-Server (openssh-server) ausgeschaltet werden?
+- `DNS_RESOLVER`: Eigener DNS-Auflöserserver. 
+
