@@ -1,7 +1,7 @@
 ## Installation
 
 Installieren Sie noch folgende Pakete auf dem frisch installierten Debian Server nach:<br>
-`apt install openssh-server unzip wget sudo`
+`apt install openssh-server unzip wget sudo nano`
 
 Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
 `wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.4.zip`<br>
@@ -17,6 +17,10 @@ Mit `ls -lha` sollten Sie folgende Ansicht erhalten:<br>
 Wechseln Sie zum Root User:<br>
 `su root`
 
+(_Optional_) Sie haben nun die Möglichkeit, alle Einstellungen vorher in einer Einstellungsdatei einzutragen.
+Das spart natürlich Schreibarbeit, falls Sie das Skript erneut ausführen möchten. Lesen Sie dafür [Installation mit Einstellungsdatei](#installation-mit-einstellungsdatei)
+
+### Installation
 Starten Sie die Installation mit dem Befehl<br>
 `sudo ./setup-nextcloud-hpb.sh`
 
@@ -99,9 +103,19 @@ Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiteru
 
 ![15hpbsetup](https://user-images.githubusercontent.com/109531545/205442828-43862265-6ca6-4616-bb50-7f9b8ec6930e.png)
 
-
-
 Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
+### Installation mit Einstellungsdatei
+Bearbeiten Sie die `settings.sh`-Datei mit:<br>
+```bash
+nano settings.sh
+```
 
+Es sind alle Einstellungsmöglichkeiten [hier](#einstellungsdatei-einstellmöglichkeiten) und in der Datei (aber auf Englisch) erklärt.
 
+Beenden Sie via `STRG+X` den Nano-Editor. Beachten Sie die Anweisungen am unteren Bildschirmrand.
+
+Starten Sie die Installation mit dem Befehl<br>
+```
+sudo ./setup-nextcloud-hpb.sh settings.sh
+```
