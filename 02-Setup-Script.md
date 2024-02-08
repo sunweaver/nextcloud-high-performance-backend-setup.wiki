@@ -3,9 +3,9 @@
 Installieren Sie noch folgende Pakete auf dem frisch installierten Debian Server nach:<br>
 `apt install openssh-server unzip wget sudo nano`
 
-Sie laden die Datei des Installationscripts mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
+Sie laden die Datei des Installationsskriptes mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
 `wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.4.zip`<br>
-`unzip 1.2.4.zip`(
+`unzip 1.2.4.zip`
 
 Danach wechseln Sie in den Ordner:<br>
 `cd nextcloud-high-performance-backend-setup-1.2.4`
@@ -29,24 +29,24 @@ Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie de
 ![02hpbsetup](https://user-images.githubusercontent.com/109531545/205351477-c24379c9-07e4-43d5-ad5b-389452689723.png)
 
 <br>
-In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma wie hier im Dialog dargestellt.<br>
+In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma, wie hier im Dialog dargestellt.<br>
 In unserem Bsp. hier sind das die Domains „nextcloud.domain01.org, nextcloud.domain02.org“:<br>
 
 ![03hpbsetup](https://user-images.githubusercontent.com/109531545/205351639-410b5bec-b050-4938-b592-32871f61e25c.png)
 
-Im folgenden Dialog müssen Sie die Domain des Servers eingeben, auf dem das Script aufgeführt wird. Für diese Domain wird dann später von dem Script ein Lets Encrypt-Zertifikat erstellt, damit die ganze Kommunikation zwischen Nextcloud und dem Server verschlüsselt abläuft.<br>
+Im folgenden Dialog müssen Sie die Domain des Servers eingeben, auf dem das Script aufgeführt wird. Für diese Domain wird dann später von dem Script ein Let's-Encrypt-Zertifikat erstellt, damit die ganze Kommunikation zwischen Nextcloud und dem Server verschlüsselt abläuft.<br>
 In unserem Bsp. hier ist das die Domain _„nc-workhorse.examle.org“_:<br>
 
 ![04hpbsetup](https://user-images.githubusercontent.com/109531545/205351795-e78f4019-cdda-404e-af60-6d090fcf77aa.png)
 
-Hier gibt einem das Script die Möglichkeit den Speicherort für die jetzt erzeugten Keys selbst nochmal anzupassen. Standarmäßig wird die Datei in dem Scriptverzeichnis als _„nextcloud-hpb.secrets“_ angelegt.<br>
+Hier gibt einem das Script die Möglichkeit, den Speicherort für die jetzt erzeugten Keys selbst nochmal anzupassen. Standardmäßig wird die Datei in dem Skriptverzeichnis als _„nextcloud-hpb.secrets“_ angelegt.<br>
 
 ![05hpbsetup](https://user-images.githubusercontent.com/109531545/205352605-8cbf04cb-36e3-41f4-91b9-bb2ddd770c1a.png)
 
 
-Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingeben, damit der Server ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in _msmtp_ konfiguriert werden kann:<br>
+Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingeben, damit der Server Ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in _msmtp_ konfiguriert werden kann:<br>
 
-- E-Mail-Adresse (für Lets Encypt)
+- E-Mail-Adresse (für Let's Encrypt)
 
 Smarthost Daten Mailserver:
 - Passwort
@@ -55,44 +55,39 @@ Smarthost Daten Mailserver:
 - Port 
 
 
-Hier geben Sie jetzt die Email Adresse ein an die das System dann die Nachrichten schickt. Diese Email Adresse wird auch bei Let's Encrypt  hinterlegt.
+Hier geben Sie jetzt die E-Mail-Adresse ein, an die das System dann die Nachrichten schickt. Diese E-Mail-Adresse wird auch bei Let's Encrypt hinterlegt.
 
 ![06hpbsetup](https://user-images.githubusercontent.com/109531545/205352762-b47b3e14-95b5-46df-ace8-e4644f7ed673.png)
 
-Hier geben Sie jetzt das Passwort von dem Smtp Account ein über die das Sytem die Emailsversenden soll.
+Hier geben Sie jetzt das Passwort von dem SMTP Account ein, über die das System die E-Mails versenden soll.
 
 ![07hpbsetup](https://user-images.githubusercontent.com/109531545/205352952-bfb3a480-f1f6-4024-aaf4-e8592bef1118.png)
 
-Hier geben Sie jetzt den Usernamen (z.B. johndoe@example.org) von dem Smtp Account ein über die das Sytem die Emailsversenden soll.
+Hier geben Sie jetzt den Usernamen (z.B. johndoe@example.org) von dem SMTP Account ein, über die das System die E-Mails versenden soll.
 
 ![08hpbsetup](https://user-images.githubusercontent.com/109531545/205352985-197f0a52-e4c0-41f3-b7d3-bf908001a9da.png)
 
-Hier geben Sie jetzt den Smtp-Mialserver über den die Mails versendet werden sollen.
+Hier geben Sie jetzt den SMTP-Mailserver, über den die Mails versendet werden sollen.
 
 ![09hpbsetup](https://user-images.githubusercontent.com/109531545/205353015-f04a2c6b-7d68-4383-bd9e-55a44298ecd5.png)
 
-
-Hier geben Sie jetzt den Port (Standart ist 587) fpr Smtp-Mialserver ein. Sie können mit dem Script nur Smtp Server konfigurieren die TLS verschlüsselung erlauben.
+Hier geben Sie jetzt den Port (Standard ist 587) für SMTP-Mailserver ein. Sie können mit dem Skript nur SMTP Server konfigurieren, die TLS Verschlüsselung erlauben.
 
 ![10hpbsetup](https://user-images.githubusercontent.com/109531545/205353164-a2fd3ebf-6455-438f-9333-468999c72ae9.png)
-
-
 
 Im folgenden Dialog bestätigen Sie bitte das Let's Encrypt-Zertifikat. Dies ist nötig, damit Ihre Nextcloud-Instanz und der Server verschlüsselt kommunizieren können:<br>
 
 ![11hpbsetup](https://user-images.githubusercontent.com/109531545/205353484-4883b6b5-548b-4c9d-9f2d-671893e90e0c.png)
 
-
-Im folgenden Dialog können Sie den SSH-Zugang deaktivieren. Standardmäßig würden wir empfehlen ihn nicht zu deaktivieren. Wenn man aber den Server noch besser absichern will, kann man den SSH-Zugriff hier einfach abschalten:<br>
+Im folgenden Dialog können Sie den SSH-Zugang deaktivieren. Standardmäßig würden wir empfehlen, ihn nicht zu deaktivieren. Wenn man aber den Server noch besser absichern will, kann man den SSH-Zugriff hier einfach abschalten:<br>
 
 ![12hpbsetup](https://user-images.githubusercontent.com/109531545/205353627-e8bdb6b7-a5fe-4435-bc1a-1220833c3392.png)
 
-Falls wir irgendwann ein Debian Paket anbieten könnte man hier Auswähle ob das Paket installiert wird oder das alles aus den Quellen erstellt wird. Hier bitte einfach weiter klicken.
+Hier kann man je nach Debianversion auswählen, ob das Paket installiert wird oder dass alles aus den Quellen erstellt/gebaut wird. Für Debianversionen unter 13 (Trixie) empfehlen, wir aus den Paketquellen zu bauen. 
 
 ![13hpbsetup](https://user-images.githubusercontent.com/109531545/205353928-4b0a6c6e-5dff-42ef-8923-887dc4a692c1.png)
 
-
-Jetzt läuft das Script durch, konfiguriert und installiert alles automatisch. Sie erhalten wenn alles durchgelaufen ist eine Zusammenfassung mit allen Daten.
+Jetzt läuft das Skript durch, konfiguriert und installiert alles automatisch. Sie erhalten, wenn alles durchgelaufen ist, eine Zusammenfassung mit allen Daten.
 
 ![14hpbsetup](https://user-images.githubusercontent.com/109531545/205353998-2f9436ed-99ad-4a13-b154-4c40449726bc.png)
 
@@ -113,7 +108,7 @@ sudo ./setup-nextcloud-hpb.sh settings.sh
 
 ## Ausgabe
 
-Als Ausgabe bekommen Sie alle Keys und URLs die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein. Kopieren Sie sich die Ausgabe des Scripts da Sie die Daten jetzt in die [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
+Als Ausgabe bekommen Sie alle Keys und URLs, die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein. Kopieren Sie sich die Ausgabe des Skripts, da Sie die Daten jetzt in die [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
 ![15hpbsetup](https://user-images.githubusercontent.com/109531545/205442828-43862265-6ca6-4616-bb50-7f9b8ec6930e.png)
 
