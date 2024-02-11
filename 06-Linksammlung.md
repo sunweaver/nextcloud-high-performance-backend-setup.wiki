@@ -20,6 +20,7 @@ Hier finden Sie eine zusammenstellung von Beschreibungen und Installations Anlei
 
 ## Installationsbeschreibungen:
 
+* [Complete Guide on How to Setup a Nextcloud Spreed Signaling Server on Debian (12) Bookworm] (https://kaamoscreations.com/nextcloud_signaling_and_turn_server_on_debian_12_bookworm)
 * [Arno Wetzel - Talk mit coturn und eigenem Signaling-Server (High Performance Backend)](https://arnowelzel.de/nextcloud-talk-mit-coturn-und-eigenem-signaling-server)
 * [Carsten Rieger - Nextcloud mit einem eigenen coturn-Server](https://www.c-rieger.de/nextcloud-und-coturn/)
 * [Carsten Rieger- High Performance Backend (Talk-App und Signaling-Server)](https://www.c-rieger.de/nextcloud-high-performance-backend-talk-app-und-signaling-server/)
