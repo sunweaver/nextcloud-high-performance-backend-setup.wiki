@@ -28,6 +28,7 @@ Hier finden Sie eine zusammenstellung von Beschreibungen und Installations Anlei
 * [Schulnetz Konzept Spreed Config](https://schulnetzkonzept.de/spreed)
 * [Collabora Multihost config](https://sdk.collaboraonline.com/docs/installation/Configuration.html#security-settings)
 * [Nextcloud All In One - on Github](https://github.com/nextcloud/all-in-one)
+* [Install CollaboraOffice on Bookworm](https://linux-nerds.org/topic/1499/nextcloud-collabora-installation-debian-bookworm-12)
 
 ## Misc
 * [Digitalcourage - Freie software für Bildung](https://digitalcourage.de/netzwerk-freie-schulsoftware)
