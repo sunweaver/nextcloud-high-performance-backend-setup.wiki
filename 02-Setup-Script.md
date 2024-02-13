@@ -139,26 +139,26 @@ Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung 
 ## Dienste und Logdateien
 
 **Dienste Status abfragen:**
-sytemctl status nginx
-systemctl status nextcloud-spreed-signaling.service
-systemctl status janus.service
-systemctl status nats-server.service
-systemctl status coturn.service
+sytemctl status nginx<br>
+systemctl status nextcloud-spreed-signaling.service<br>
+systemctl status janus.service<br>
+systemctl status nats-server.service<br>
+systemctl status coturn.service<br>
 
 **Logdatein ansehen:**
-journalctl -u nginx -f
-tail -f /var/log/nginx/access.log
-tail -f /var/log/nginx/error.log
+journalctl -u nginx -f<br>
+tail -f /var/log/nginx/access.log<br>
+tail -f /var/log/nginx/error.log<br>
 
-journalctl -u nextcloud-spreed-signaling -f
-journalctl -u janus -f
-journalctl -u nats-server -f
-journalctl -u coturn.service -f
+journalctl -u nextcloud-spreed-signaling -f<br>
+journalctl -u janus -f<br>
+journalctl -u nats-server -f<br>
+journalctl -u coturn.service -f<br>
 
 **Erweitertes Logs:**
 
 Dazu folgendes Installieren: 
-apt install rsyslog logrotate
+apt install rsyslog logrotate<br>
 
 `less /var/log/syslog` + STRG+F<br>
 Zum Beenden: STRG+C + q
