@@ -136,3 +136,31 @@ Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung 
 - `#DISABLE_SSH_SERVER`: Soll der SSH-Server (openssh-server) ausgeschaltet werden?
 - `DNS_RESOLVER`: Eigener DNS-Auflöserserver. 
 
+## Dienste und Logdateien
+
+**Dienste Status abfragen:**
+> sytemctl status nginx
+> systemctl status nextcloud-spreed-signaling.service
+> systemctl status janus.service
+> systemctl status nats-server.service
+> systemctl status coturn.service
+
+**Logdatein ansehen:**
+> journalctl -u nginx -f
+> tail -f /var/log/nginx/access.log
+> tail -f /var/log/nginx/error.log
+
+> journalctl -u nextcloud-spreed-signaling -f
+> journalctl -u janus -f
+> journalctl -u nats-server -f
+> journalctl -u coturn.service -f
+
+**Erweitertes Logs:**
+
+Dazu folgendes Installieren: 
+> apt install rsyslog logrotate
+
+> `less /var/log/syslog` + STRG+F
+> Zum Beenden: STRG+C + q
+
+
