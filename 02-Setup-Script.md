@@ -138,14 +138,14 @@ Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung 
 
 ## Dienste und Logdateien
 
-**Dienste Status abfragen:**
+**Dienste Status abfragen:**<br>
 sytemctl status nginx<br>
 systemctl status nextcloud-spreed-signaling.service<br>
 systemctl status janus.service<br>
 systemctl status nats-server.service<br>
 systemctl status coturn.service<br>
 
-**Logdatein ansehen:**
+**Logdatein ansehen:**<br>
 journalctl -u nginx -f<br>
 tail -f /var/log/nginx/access.log<br>
 tail -f /var/log/nginx/error.log<br>
