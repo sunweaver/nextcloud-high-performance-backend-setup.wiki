@@ -160,7 +160,7 @@ journalctl -u coturn.service -f
 Dazu folgendes Installieren: 
 apt install rsyslog logrotate
 
-`less /var/log/syslog` + STRG+F
+`less /var/log/syslog` + STRG+F<br>
 Zum Beenden: STRG+C + q
 
 
