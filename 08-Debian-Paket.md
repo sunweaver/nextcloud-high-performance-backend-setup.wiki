@@ -3,7 +3,7 @@ Damit man einfach seiner server verwalten kann gibt es den Nextcloud Talk Server
 Debian:<br>
 https://packages.debian.org/source/bookworm-backports/nextcloud-spreed-signaling<br>
 
-Sourcecode des _Spreed standalone signaling server_:
+Sourcecode des _Spreed standalone signaling server_:<br>
 https://github.com/strukturag/nextcloud-spreed-signaling<br>
 
 Das Paket ist in folgende vier Teile aufgeteilt:<br>
