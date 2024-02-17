@@ -125,14 +125,14 @@ Please enter the keys and URLs in the Nextcloud. You can find the appropriate in
 - `TMP_DIR_PATH`: Files important for the script are temporarily stored in this folder.
 - `SECRETS_FILE_PATH`: File name where the [Output](#Ausgabe) geshould be saved.
 - SMTP E-Mail Config:
-  - Bitte hier die mitgelieferten Daten des E-Mail-Providers eintragen! 
-  - `EMAIL_USER_ADDRESS`:  Adresse
-  - `EMAIL_USER_PASSWORD`: Password
-  - `EMAIL_USER_USERNAME`: Benutzername (Meistens auch E-Mail-Adresse)
-  - `EMAIL_SERVER_HOST`: Domain des Mailserver
-  - `#EMAIL_SERVER_PORT`: Meistens 25 oder 587
-- `#DISABLE_SSH_SERVER`: Soll der SSH-Server (openssh-server) ausgeschaltet werden?
-- `DNS_RESOLVER`: Eigener DNS-Auflöserserver. 
+  Please enter the email provider details provided here!
+  - `EMAIL_USER_ADDRESS`:  Email adresse
+  - `EMAIL_USER_PASSWORD`: password
+  - `EMAIL_USER_USERNAME`: Username (usually also email address)
+  - `EMAIL_SERVER_HOST`: Domain of the mail server
+  - `#EMAIL_SERVER_PORT`: mostly 25 oder 587
+- `#DISABLE_SSH_SERVER`: Should the SSH server (openssh-server) be turned off?
+- `DNS_RESOLVER`: Own DNS resolver server. 
 
 ## Services and log files
 
