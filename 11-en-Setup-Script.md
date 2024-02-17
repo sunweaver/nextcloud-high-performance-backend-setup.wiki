@@ -113,17 +113,17 @@ As an output you will receive all the keys and URLs that you need for the Nextcl
 Please enter the keys and URLs in the Nextcloud. You can find the appropriate instructions [here](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
 ## Settings explained in the settings file
-- `DRY_RUN`: Wenn `true`, dann wird nichts wirklich am System geändert.
-- `UNATTENDED_INSTALL`: Wenn `true`, dann werden so viele Fragen wie möglich ausgelassen. Es kann aber sein, dass (vor allem beim ersten Start) 
-- `NEXTCLOUD_SERVER_FQDNS`: Die Domain des Nextcloud-Servers. Es können hier mehrere angegeben werden, die durch Kommata getrennt werden.
-- `SERVER_FQDN`: Die Domain des High-Performance-Backend-Servers.
-- `SSL_*`: Bitte nicht verändern. Es sei denn, Sie wissen, was Sie tun (sonst Sourcecode angucken).
-- `DHPARAM_PATH`: Bitte nicht verändern. Es sei denn, Sie wissen, was Sie tun (sonst Sourcecode angucken).
-- `SHOULD_INSTALL_*`: Regelt, ob dieses Paket installiert werden soll (gilt, nur wenn `UNATTENDED_INSTALL=true`). 
-- `SIGNALING_BUILD_FROM_SOURCES`: Soll Signaling (und seine Abhängigkeiten) direkt von den Quellen gebaut werden? (Anstelle von Installation von öffentlichen Debian Repositories).
-- `LOGFILE_PATH`: Speichert den kompletten Text, der vom Skript ausgegeben wird. Das ist sehr nützlich für die Entwickler, falls Sie einen [Bugreport](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/issues/new) erstellen möchten.
-- `TMP_DIR_PATH`: In diesem Ordner werden für das Skript wichtige Dateien zwischengelagert.
-- `SECRETS_FILE_PATH`: Dateiname, wo die [Ausgabe](#Ausgabe) gespeichert werden sollen.
+- `DRY_RUN`: If `true`, then nothing is really changed in the system.
+- `UNATTENDED_INSTALL`: If `true`, then as many questions as possible are left out. However, it may be that (especially when starting for the first time) 
+- `NEXTCLOUD_SERVER_FQDNS`: The domain of the Nextcloud server. Several can be specified here, separated by commas.
+- `SERVER_FQDN`: The domain of the high-performance backend server.
+- `SSL_*`: Please don't change it. Unless you know what you're doing (otherwise look at source code).
+- `DHPARAM_PATH`: Please don't change it. Unless you know what you're doing (otherwise look at source code).
+- `SHOULD_INSTALL_*`: Controls whether this package should be installed (applies only if UNATTENDED_INSTALL=true).
+- `SIGNALING_BUILD_FROM_SOURCES`: hould signaling (and its dependencies) be built directly from the sources? (Instead of installing from public Debian repositories).
+- `LOGFILE_PATH`: Saves the complete text output by the script. This is very useful for the developers if they want to create an [Bugreport](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/issues/new) erstellen möchten.
+- `TMP_DIR_PATH`: Files important for the script are temporarily stored in this folder.
+- `SECRETS_FILE_PATH`: File name where the [Output](#Ausgabe) geshould be saved.
 - SMTP E-Mail Einstellungen:
   - Bitte hier die mitgelieferten Daten des E-Mail-Providers eintragen! 
   - `EMAIL_USER_ADDRESS`:  Adresse
