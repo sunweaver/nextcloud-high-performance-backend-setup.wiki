@@ -38,55 +38,54 @@ In our example here this is the domain “nc-workhorse.examle.org” :<br>
 
 ![04hpbsetup](https://user-images.githubusercontent.com/109531545/205351795-e78f4019-cdda-404e-af60-6d090fcf77aa.png)
 
-Hier gibt einem das Script die Möglichkeit, den Speicherort für die jetzt erzeugten Keys selbst nochmal anzupassen. Standardmäßig wird die Datei in dem Skriptverzeichnis als _„nextcloud-hpb.secrets“_ angelegt.<br>
+Here the script gives you the opportunity to adjust the storage location for the keys you have now created. By default, the file is created in the script directory as “nextcloud-hpb.secrets” .<br>
 
 ![05hpbsetup](https://user-images.githubusercontent.com/109531545/205352605-8cbf04cb-36e3-41f4-91b9-bb2ddd770c1a.png)
 
 
-Hier können Sie Ihre E-Mail-Adresse sowie einen Mailserver eingeben, damit der Server Ihnen auch Statusinformationen zusenden kann. Bitte geben Sie folgende Daten ein, damit auf dem Server der passende Smarthost in _msmtp_ konfiguriert werden kann:<br>
+Here you can enter your email address and a mail server so that the server can also send you status information. Please enter the following data so that the appropriate smart host can be configured on the server in msmtp :<br>
 
 - E-Mail-Adresse (für Let's Encrypt)
 
-Smarthost Daten Mailserver:
+Smarthost Data Mailserver:
 - Passwort
 - Benutzername
 - Mailserver
 - Port 
 
-
-Hier geben Sie jetzt die E-Mail-Adresse ein, an die das System dann die Nachrichten schickt. Diese E-Mail-Adresse wird auch bei Let's Encrypt hinterlegt.
+Here you enter the email address to which the system will then send the messages. This email address is also stored with Let's Encrypt.
 
 ![06hpbsetup](https://user-images.githubusercontent.com/109531545/205352762-b47b3e14-95b5-46df-ace8-e4644f7ed673.png)
 
-Hier geben Sie jetzt das Passwort von dem SMTP Account ein, über die das System die E-Mails versenden soll.
+Here you now enter the password for the SMTP account through which the system should send the emails.
 
 ![07hpbsetup](https://user-images.githubusercontent.com/109531545/205352952-bfb3a480-f1f6-4024-aaf4-e8592bef1118.png)
 
-Hier geben Sie jetzt den Usernamen (z.B. johndoe@example.org) von dem SMTP Account ein, über die das System die E-Mails versenden soll.
+Here you now enter the user name (e.g. [johndoe@example.org](mailto:johndoe@example.org) ) of the SMTP account through which the system should send the emails.
 
 ![08hpbsetup](https://user-images.githubusercontent.com/109531545/205352985-197f0a52-e4c0-41f3-b7d3-bf908001a9da.png)
 
-Hier geben Sie jetzt den SMTP-Mailserver, über den die Mails versendet werden sollen.
+Here you now enter the SMTP mail server through which the emails should be sent.
 
 ![09hpbsetup](https://user-images.githubusercontent.com/109531545/205353015-f04a2c6b-7d68-4383-bd9e-55a44298ecd5.png)
 
-Hier geben Sie jetzt den Port (Standard ist 587) für SMTP-Mailserver ein. Sie können mit dem Skript nur SMTP Server konfigurieren, die TLS Verschlüsselung erlauben.
+Here you now enter the port (default is 587) for SMTP mail server. You can only use the script to configure SMTP servers that allow TLS encryption.
 
 ![10hpbsetup](https://user-images.githubusercontent.com/109531545/205353164-a2fd3ebf-6455-438f-9333-468999c72ae9.png)
 
-Im folgenden Dialog bestätigen Sie bitte das Let's Encrypt-Zertifikat. Dies ist nötig, damit Ihre Nextcloud-Instanz und der Server verschlüsselt kommunizieren können:<br>
+In the following dialog, please confirm the Let's Encrypt certificate. This is necessary so that your Nextcloud instance and the server can communicate encrypted:<br>
 
 ![11hpbsetup](https://user-images.githubusercontent.com/109531545/205353484-4883b6b5-548b-4c9d-9f2d-671893e90e0c.png)
 
-Im folgenden Dialog können Sie den SSH-Zugang deaktivieren. Standardmäßig würden wir empfehlen, ihn nicht zu deaktivieren. Wenn man aber den Server noch besser absichern will, kann man den SSH-Zugriff hier einfach abschalten:<br>
+In the following dialog you can deactivate SSH access. By default we would recommend not disabling it. But if you want to secure the server even better, you can simply switch off SSH access here:<br>
 
 ![12hpbsetup](https://user-images.githubusercontent.com/109531545/205353627-e8bdb6b7-a5fe-4435-bc1a-1220833c3392.png)
 
-Hier kann man je nach Debianversion auswählen, ob das Paket installiert wird oder dass alles aus den Quellen erstellt/gebaut wird. Für Debianversionen unter 13 (Trixie) empfehlen, wir aus den Paketquellen zu bauen. 
+Depending on the Debian version, you can choose here whether the package is installed or whether everything is created/built from the sources. For Debian versions below 13 (Trixie), we recommend building from the package sources. 
 
 ![13hpbsetup](https://user-images.githubusercontent.com/109531545/205353928-4b0a6c6e-5dff-42ef-8923-887dc4a692c1.png)
 
-Jetzt läuft das Skript durch, konfiguriert und installiert alles automatisch. Sie erhalten, wenn alles durchgelaufen ist, eine Zusammenfassung mit allen Daten.
+Now the script runs, configures and installs everything automatically. Once everything has gone through, you will receive a summary with all the data.
 
 ![14hpbsetup](https://user-images.githubusercontent.com/109531545/205353998-2f9436ed-99ad-4a13-b154-4c40449726bc.png)
 
