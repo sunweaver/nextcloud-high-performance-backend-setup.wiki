@@ -1,41 +1,40 @@
 ## Installation
 
-Installieren Sie noch folgende Pakete auf dem frisch installierten Debian Server nach:<br>
+Install the following packages on the freshly installed Debian server:<br>
 `apt install openssh-server unzip wget sudo nano`
 
-Sie laden die Datei des Installationsskriptes mit „wget“ in ein Verzeichnis auf Ihrem Server herunter und entpacken diese dort:<br>
+You download the installation script file using “wget” to a directory on your server and unzip it there:<br>
 `wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.6.zip`<br>
 `unzip 1.2.6.zip`
 
-Danach wechseln Sie in den Ordner:<br>
+Then go to the folder:<br>
 `cd nextcloud-high-performance-backend-setup-1.2.6`
 
-Mit `ls -lha` sollten Sie folgende Ansicht erhalten:<br>
+With 'ls -lha' you should get the following view:<br>
 
 ![01hpbsetup](https://user-images.githubusercontent.com/109531545/205351356-890d3883-df9f-4c8b-ba0d-6fbc96d3ee95.png)
 
-Wechseln Sie zum Root User:<br>
+Switch to root user:<br>
 `su root`
 
-(_Optional_) Sie haben nun die Möglichkeit, alle Einstellungen vorher in einer Einstellungsdatei einzutragen.
-Das spart natürlich Schreibarbeit, falls Sie das Skript erneut ausführen möchten. Lesen Sie dafür [Installation mit Einstellungsdatei](#installation-mit-einstellungsdatei)
+( Optional ) You now have the option of entering all settings in a settings file beforehand. Of course, this saves paperwork if you want to run the script again. To do this, read [Installation mit Einstellungsdatei](#installation-mit-einstellungsdatei)
 
 ### Installation
-Starten Sie die Installation mit dem Befehl<br>
+Start the installation with the command<br>
 `sudo ./setup-nextcloud-hpb.sh`
 
-Jetzt öffnet sich das erste Auswahlmenü, in dem Sie wählen können, ob Sie den Talk-Server und Collabora Office installieren wollen oder jeweils nur das eine oder andere. Dies kann in größeren Umgebungen Sinn machen. Wir empfehlen hier erstmal beides auf einem Server zu installieren<br>
+Now the first selection menu opens in which you can choose whether you want to install the Talk Server and Collabora Office or just one or the other. This can make sense in larger environments. We recommend installing both on one server first<br>
 
 ![02hpbsetup](https://user-images.githubusercontent.com/109531545/205351477-c24379c9-07e4-43d5-ad5b-389452689723.png)
 
 <br>
-In folgenden Dialog müssen Sie die URLs der Nextcloud-Instanzen eingeben, die später auf den Server zugreifen dürfen. Wenn Sie mehreren Nextclouds den Zugriff ermöglichen wollen, trennen Sie bitte die Domains per Komma, wie hier im Dialog dargestellt.<br>
-In unserem Bsp. hier sind das die Domains „nextcloud.domain01.org, nextcloud.domain02.org“:<br>
+In the following dialog you must enter the URLs of the Nextcloud instances that will later be allowed to access the server. If you want to give access to multiple Nextclouds, please separate the domains with a comma, as shown here in the dialog.
+In our example here these are the domains “nextcloud.domain01.org, nextcloud.domain02.org”:<br>
 
 ![03hpbsetup](https://user-images.githubusercontent.com/109531545/205351639-410b5bec-b050-4938-b592-32871f61e25c.png)
 
-Im folgenden Dialog müssen Sie die Domain des Servers eingeben, auf dem das Script aufgeführt wird. Für diese Domain wird dann später von dem Script ein Let's-Encrypt-Zertifikat erstellt, damit die ganze Kommunikation zwischen Nextcloud und dem Server verschlüsselt abläuft.<br>
-In unserem Bsp. hier ist das die Domain _„nc-workhorse.examle.org“_:<br>
+In the following dialog you must enter the domain of the server on which the script is running. The script will later create a Let's Encrypt certificate for this domain so that all communication between Nextcloud and the server is encrypted.
+In our example here this is the domain “nc-workhorse.examle.org” :<br>
 
 ![04hpbsetup](https://user-images.githubusercontent.com/109531545/205351795-e78f4019-cdda-404e-af60-6d090fcf77aa.png)
 
