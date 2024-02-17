@@ -17,6 +17,11 @@ Das Paket ist in folgende vier Teile aufgeteilt:<br>
 **nextcloud-spreed-signaling-proxy**<br>
     Standalone signaling server for Nextcloud Talk - proxy<br>
 
+**Aufbau des Nextcloud Talk Clusters:**
+![talk_server_clustering2](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/assets/109531545/6fcfe9bb-2f1f-4d26-9283-245eb448ab56)
+
+
+
 
 # Benchmark Test
 
