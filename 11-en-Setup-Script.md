@@ -89,30 +89,30 @@ Now the script runs, configures and installs everything automatically. Once ever
 
 ![14hpbsetup](https://user-images.githubusercontent.com/109531545/205353998-2f9436ed-99ad-4a13-b154-4c40449726bc.png)
 
-### Installation mit Einstellungsdatei
-Bearbeiten Sie die `settings.sh`-Datei mit:<br>
+### Installation with settings file
+Edit the `settings.sh`-file with:<br>
 ```bash
 nano settings.sh
 ```
 
-Es sind alle Einstellungsmöglichkeiten [hier](#Einstellungen-in-der-Einstellungsdatei-erklärt) und in der Datei (aber auf Englisch) erklärt.
+All setting options are explained [here](#Einstellungen-in-der-Einstellungsdatei-erklärt) and in the file (but in English).
 
-Beenden Sie via `STRG+X` den Nano-Editor. Beachten Sie die Anweisungen am unteren Bildschirmrand.
+Exit via `STRG+X` the Nano editor. Follow the instructions at the bottom of the screen.
 
-Starten Sie die Installation mit dem Befehl<br>
+Start the installation with the command:<br>
 ```
 sudo ./setup-nextcloud-hpb.sh settings.sh
 ```
 
-## Ausgabe
+## Output
 
-Als Ausgabe bekommen Sie alle Keys und URLs, die Sie für die Nextcloud-Erweiterung brauchen. Hier sehen Sie eine Beispiel-Ausgabe, die auch in der Datei _„nextcloud-hpb.secrets“_ in dem Install-Ordner abgespeichert wurde. Diese Daten tragen Sie in Ihrer Nextcloud unter Einstellungen im Talk- und Nextcloud Office-Modul ein. Kopieren Sie sich die Ausgabe des Skripts, da Sie die Daten jetzt in die [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
+As an output you will receive all the keys and URLs that you need for the Nextcloud extension. Here you can see an example output, which was also saved in the “nextcloud-hpb.secrets” file in the install folder. You enter this data in your Nextcloud under Settings in the Talk and Nextcloud Office module. Copy the output of the script as you now [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
 ![15hpbsetup](https://user-images.githubusercontent.com/109531545/205442828-43862265-6ca6-4616-bb50-7f9b8ec6930e.png)
 
-Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung finden Sie [hier](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
+Please enter the keys and URLs in the Nextcloud. You can find the appropriate instructions [here](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
-## Einstellungen in der Einstellungsdatei erklärt
+## Settings explained in the settings file
 - `DRY_RUN`: Wenn `true`, dann wird nichts wirklich am System geändert.
 - `UNATTENDED_INSTALL`: Wenn `true`, dann werden so viele Fragen wie möglich ausgelassen. Es kann aber sein, dass (vor allem beim ersten Start) 
 - `NEXTCLOUD_SERVER_FQDNS`: Die Domain des Nextcloud-Servers. Es können hier mehrere angegeben werden, die durch Kommata getrennt werden.
