@@ -124,7 +124,7 @@ Please enter the keys and URLs in the Nextcloud. You can find the appropriate in
 - `LOGFILE_PATH`: Saves the complete text output by the script. This is very useful for the developers if they want to create an [Bugreport](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/issues/new) erstellen möchten.
 - `TMP_DIR_PATH`: Files important for the script are temporarily stored in this folder.
 - `SECRETS_FILE_PATH`: File name where the [Output](#Ausgabe) geshould be saved.
-- SMTP E-Mail Einstellungen:
+- SMTP E-Mail Config:
   - Bitte hier die mitgelieferten Daten des E-Mail-Providers eintragen! 
   - `EMAIL_USER_ADDRESS`:  Adresse
   - `EMAIL_USER_PASSWORD`: Password
@@ -134,16 +134,16 @@ Please enter the keys and URLs in the Nextcloud. You can find the appropriate in
 - `#DISABLE_SSH_SERVER`: Soll der SSH-Server (openssh-server) ausgeschaltet werden?
 - `DNS_RESOLVER`: Eigener DNS-Auflöserserver. 
 
-## Dienste und Logdateien
+## Services and log files
 
-**Dienste Status abfragen:**<br>
+**Query services status:**<br>
 sytemctl status nginx<br>
 systemctl status nextcloud-spreed-signaling.service<br>
 systemctl status janus.service<br>
 systemctl status nats-server.service<br>
 systemctl status coturn.service<br>
 
-**Logdatein ansehen:**<br>
+**View log files:**<br>
 journalctl -u nginx -f<br>
 tail -f /var/log/nginx/access.log<br>
 tail -f /var/log/nginx/error.log<br>
@@ -153,12 +153,12 @@ journalctl -u janus -f<br>
 journalctl -u nats-server -f<br>
 journalctl -u coturn.service -f<br>
 
-**Erweitertes Logs:**
+**Advanced Logs:**
 
-Dazu folgendes Installieren: 
+To do this, install the following: apt install rsyslog logrotate
 apt install rsyslog logrotate<br>
 
 `less /var/log/syslog` + STRG+F<br>
-Zum Beenden: STRG+C + q
+To end: STRG+C + q
 
 
