@@ -25,8 +25,6 @@ Eintragen der Url für den Collabora-Server. Im Bsp war das "https://nc-workhors
 
 Wählen Sie auf der gleichen Seite noch aus, ob Sie als Vorgabe ODF-Dateiformate (.odt, .odp, .ods, .odg) oder OOXML-Dateiformate (.docx, .pptx, .xlsx, (.odg)) als Format beim Erstellen von Dokumenten/Präsentationen/Tabellen/Diagrammen benutzen möchten. Wir würden Ihnen hier die Standardeinstellung (ODF) empfehlen.
 
-Wopi Config:
-In dem Feld kommen die IP-Adressen des CODE-Servers rein. Sie sollten hier die IPv4 & IPv6 Adressen Kommasepariert eingegeben.
 
 ![collarbora_02b](https://user-images.githubusercontent.com/109531545/205450443-2616c60b-44ea-43c3-999d-6874080811c9.png)
 
@@ -34,13 +32,10 @@ In dem Feld kommen die IP-Adressen des CODE-Servers rein. Sie sollten hier die I
 
 Hier können Sie eigene Schriften hochladen die Sie später in Collabora Office verwenden wollen. Die Mts-Corefonts mit Arial, Times u.s.w sind aber durch das Script schon vorinstalliert. Diese Funktion funktioniert erst ab Nextcloud Hub3 (NC 25)
 
+Wopi Config:
+In dem Feld kommen die IP-Adressen des CODE-Servers rein. Sie sollten hier die IPv4 & IPv6 Adressen Kommasepariert eingegeben.
+
 ![collarbora_03 okularb](https://user-images.githubusercontent.com/109531545/205450450-75aeeeb1-955e-407f-9f15-324045715208.png)
-
-
-
-
-
-
 
 
 
