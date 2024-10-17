@@ -95,7 +95,7 @@ Edit the `settings.sh`-file with:<br>
 nano settings.sh
 ```
 
-All setting options are explained [here](#Einstellungen-in-der-Einstellungsdatei-erklärt) and in the file (but in English).
+All setting options are explained [here](#settings-explained-in-the-settings-file) and in the file (but in English).
 
 Exit via `STRG+X` the Nano editor. Follow the instructions at the bottom of the screen.
 
@@ -106,7 +106,7 @@ sudo ./setup-nextcloud-hpb.sh settings.sh
 
 ## Output
 
-As an output you will receive all the keys and URLs that you need for the Nextcloud extension. Here you can see an example output, which was also saved in the “nextcloud-hpb.secrets” file in the install folder. You enter this data in your Nextcloud under Settings in the Talk and Nextcloud Office module. Copy the output of the script as you now [Nextcloud eingeben müssen!](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
+As an output, you will receive all the keys and URLs that you need for the Nextcloud extension. Here you can see an example output, which was also saved in the “nextcloud-hpb.secrets” file in the installation folder. You may enter this data in your Nextcloud under Settings in the Talk and Nextcloud Office module. See here: (https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
 ![15hpbsetup](https://user-images.githubusercontent.com/109531545/205442828-43862265-6ca6-4616-bb50-7f9b8ec6930e.png)
 
