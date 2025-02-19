@@ -1,14 +1,15 @@
 ## Installation
 
 Install the following packages on the freshly installed Debian server:<br>
-`apt install openssh-server unzip wget sudo nano`
+`apt install openssh-server unzip wget sudo nano jq`
 
 You download the installation script file using “wget” to a directory on your server and unzip it there:<br>
-`wget https://github.com/sunweaver/nextcloud-high-performance-backend-setup/archive/refs/tags/1.2.6.zip`<br>
-`unzip 1.2.6.zip`
+`wget -O latest.zip $(wget -q -O - 'https://api.github.com/repos/sunweaver/nextcloud-high-performance-backend-setup/releases/latest' | jq -r '.zipball_url')`<br>
+
+Unpack the files with: `unzip latest.zip`
 
 Then go to the folder:<br>
-`cd nextcloud-high-performance-backend-setup-1.2.6`
+`cd sunweaver-nextcloud-high-performance-backend-setup-*`
 
 With 'ls -lha' you should get the following view:<br>
 
