@@ -1,8 +1,10 @@
-Um eine Nextcloud anhand des Scripts mit dem Collabora Office und dem High Performance Backend (Nextcloud Talk) zu erweitern, brauchen Sie Nachfolgendes um das Script erfolgreich zu installieren.
+Um eine Nextcloud anhand des Scripts mit dem Collabora Office und dem High Performance Backend (Nextcloud Talk) zu erweitern, brauchen Sie Nachfolgendes, um das Script erfolgreich zu installieren.
 
 Sie benötigen:
 * eine Nextcloud mit Admin-User
-* Ein Server mit einer öffentlich zugänglichen IP! (nicht für Systeme hinter einer Firewall oder NAT mit privater Adresse)
+* Ein Server mit einer öffentlich zugänglichen IP!
+  * Nicht für Systeme hinter einer Firewall, Reverse Proxy oder NAT mit privater Adresse gedach, da der COTURN-Service für Signaling öffentlich zugänglich sein muss.
+  * Das gilt nicht für die Nextcloud Instanzen. Diese dürfen gerne hinter z.B. einem reverse Proxy geschaltet werden.
 * einen Server mit Debian 12, auf dem das Script ausgeführt wird
 * eine Subdomain für den Server
 * einen Email-Account
