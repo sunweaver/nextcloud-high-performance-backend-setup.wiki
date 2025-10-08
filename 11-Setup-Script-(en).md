@@ -3,7 +3,7 @@
 Install the following packages on the freshly installed Debian server:<br>
 `apt install openssh-server unzip wget sudo nano jq`
 
-You download the installation script file using “wget” to a directory on your server and unzip it there:<br>
+You download the installation script file using “wget” and “jq“ to a directory on your server and unzip it there:<br>
 `wget -O latest.zip $(wget -q -O - 'https://api.github.com/repos/sunweaver/nextcloud-high-performance-backend-setup/releases/latest' | jq -r '.zipball_url')`<br>
 
 Unpack the files with: `unzip latest.zip`
