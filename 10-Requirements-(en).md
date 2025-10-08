@@ -6,7 +6,7 @@ You need:
 * A server with a publicly accessible IP!
   * Not intended for systems behind a firewall, reverse proxy, or NAT with a private address, as the COTURN service must be publicly accessible for signaling.
   * This does not apply to Nextcloud instances. These may be connected behind a reverse proxy, for example.
-* a server running Debian 12 running the script
+* a server running Debian 13 running the script
 * a subdomain for the server
 * an email account
 
@@ -37,7 +37,7 @@ For example, if you want to operate the Talk module without your own HPB server,
 [Spreed --> Responsible Mr. Brain Krause](https://www.spreed.eu/de/contact-nextcloud-talk-high-performance-backend/)
 
 ## Server
-You must install a fresh Debian 12 on your own server as the server on which the script is executed and with which the services of the Talk server and the Nextcloud office are later offered. The server should ideally be located in a data center with a good connection, since the video streams are distributed from there to the participants.
+You must install a fresh Debian 13 on your own server as the server on which the script is executed and with which the services of the Talk server and the Nextcloud office are later offered. The server should ideally be located in a data center with a good connection, since the video streams are distributed from there to the participants.
 
 The load on such a server can vary greatly. A school has a completely different user behavior than, for example, a company. Also, you only need a minimal operation during the summer holidays. If the pandemic drives everyone back to homeschooling and working from home, more computing power will be needed accordingly. Therefore, I recommend virtual servers here, which can be adapted to the load depending on the scenario. As a result, the operating costs can be kept extremely low. The servers can also be easily cloned, so that the infrastructure can always be easily adapted.
 
@@ -56,7 +56,7 @@ It is always important to me that the servers (virtual or physical) have the fol
 * freely scalable hardware
 * Backup (at least 7 days)
 * Snapshot
-* Debian 12
+* Debian 13
 * Vendor firewall
 
 ## The subdomain
