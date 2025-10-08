@@ -3,9 +3,9 @@ Um eine Nextcloud anhand des Scripts mit dem Collabora Office und dem High Perfo
 Sie benötigen:
 * eine Nextcloud mit Admin-User
 * Ein Server mit einer öffentlich zugänglichen IP!
-  * Nicht für Systeme hinter einer Firewall, Reverse Proxy oder NAT mit privater Adresse gedach, da der COTURN-Service für Signaling öffentlich zugänglich sein muss.
+  * Nicht für Systeme hinter einer Firewall, Reverse Proxy oder NAT mit privater Adresse gedacht, da der COTURN-Service für Signaling öffentlich zugänglich sein muss.
   * Das gilt nicht für die Nextcloud Instanzen. Diese dürfen gerne hinter z.B. einem reverse Proxy geschaltet werden.
-* einen Server mit Debian 12, auf dem das Script ausgeführt wird
+* einen Server mit Debian 13, auf dem das Script ausgeführt wird
 * eine Subdomain für den Server
 * einen Email-Account
 
@@ -41,7 +41,7 @@ Möchte man z.B das Talk Modul ohne eigenen HPB server betreiben kann man sehr e
 
 
 ## Server
-Als Server, auf dem das Script ausgeführt wird und mit dem dann später die Dienste des Talk-Servers sowie des Nextcloud Offices angeboten werden, müssen Sie ein frisches Debian 12 auf einen eigenen Server installieren. Der Server sollte am besten in einem Rechenzentrum mit guter Anbindung stehen, da ja die Videostreams von dort zu den Teilnehmern verteilt werden. 
+Als Server, auf dem das Script ausgeführt wird und mit dem dann später die Dienste des Talk-Servers sowie des Nextcloud Offices angeboten werden, müssen Sie ein frisches Debian 13 auf einen eigenen Server installieren. Der Server sollte am besten in einem Rechenzentrum mit guter Anbindung stehen, da ja die Videostreams von dort zu den Teilnehmern verteilt werden. 
 
 Die Belastung eines solchen Servers kann sehr unterschiedlich sein. Eine Schule hat da ein ganz anderes Benutzerverhalten als z.B eine Firma. Auch braucht man in den Sommerferien nur einen minimalen Betrieb. Sollte die Pandemie alle noch einmal ins Homeschooling und Homeoffice treiben, braucht man dementsprechend mehr Rechenleistung. Daher empfehle ich hier virtuelle Server, die man je nach Szenario an die Last anpassen kann. Dadurch lassen sich die Betriebskosten extrem günstig gestalten. Es lassen sich die Server aber auch leicht klonen, so dass man die Infrastruktur immer leicht anpassen kann. 
 
@@ -60,7 +60,7 @@ Mir ist dabei immer wichtig, dass die Server (virtuell oder physisch) folgende E
 * frei skalierbare Hardware
 * Backup (mind. 7 Tage)
 * Snapshot
-* Debian 12
+* Debian 13
 * Firewall vom Anbieter
 
 
