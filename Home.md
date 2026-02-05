@@ -8,4 +8,5 @@ Im Wiki finden Sie alle wichtigen Informationen zur Installation.
 
 [Nextcloud Einstellungen](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
-
+---
+[English Language](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/09-Home-(en))
