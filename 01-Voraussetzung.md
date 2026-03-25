@@ -66,7 +66,7 @@ Mir ist dabei immer wichtig, dass die Server (virtuell oder physisch) folgende E
 
 
 
-## Subdoamin
+## Subdomain
 
 Für den Server vergeben Sie bitte eine Subdomain. In unserem Bsp. _nc-workhorse.example.org_ ist _nc-workhorse_ die Subdomain, unter der die Dienste später für die Nextcloud angeboten werden. Bitte vergeben Sie die Subdomain einen Tag früher, damit die Domain auch in allen Nameservern bekannt ist und das Let's Encrypt-Zertifikat richtig vergeben werden kann. 
 
@@ -77,10 +77,10 @@ https://docs.hetzner.com/de/konsoleh/account-management/configuration/dnsadminis
 
 ## Email Account
 
-Das Script benötigt einen Email-Account,  (smtp) über den es Ihnen Statusbenachrichtungen senden kann. Am besten legen Sie bei ihrem Maildienstleister einen Email-Account (z.B. [it@example.org](mailto:it@example.org)) für Ihren Server an .Das Script kann nur auf Mailprovider zugreifen, die per TLS ihre Emails entgegennehmen. Der Port ist einstellbar. 
+Das Script benötigt einen Email-Account,  (SMTP) über den es Ihnen Statusbenachrichtungen senden kann. Am besten legen Sie bei ihrem Maildienstleister einen Email-Account (z.B. [it@example.org](mailto:it@example.org)) für Ihren Server an. Das Script kann nur auf Mailprovider zugreifen, die per TLS ihre Emails entgegennehmen. Der Port ist einstellbar. 
 
 Bitte notieren Sie sich für das Sript folgende Daten:
-* Smtp-Server
+* SMTP-Server
 * Username
 * Passwort
 
