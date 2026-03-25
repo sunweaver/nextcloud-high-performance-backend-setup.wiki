@@ -6,9 +6,9 @@ You need:
 * A server with a publicly accessible IP!
   * Not intended for systems behind a firewall, reverse proxy, or NAT with a private address, as the COTURN service must be publicly accessible for signaling.
   * This does not apply to Nextcloud instances. These may be connected behind a reverse proxy, for example.
-* a server running Debian 13 running the script
-* a subdomain for the server
-* an email account
+* a server running **Debian 13 Trixie** running the script
+* a subdomain for the server e.g. `nc-workhorse.example.org`
+* an email account reachable via SMTP
 
 ## Nextcloud
 You can either host a Nextcloud yourself or simply rent a managed one from a provider. It is important here that you choose a provider where you also have access to the admin user. I always like to recommend the Hetzner storage share.
