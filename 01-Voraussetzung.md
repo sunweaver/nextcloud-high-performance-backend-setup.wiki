@@ -5,9 +5,9 @@ Sie benötigen:
 * Ein Server mit einer öffentlich zugänglichen IP!
   * Nicht für Systeme hinter einer Firewall, Reverse Proxy oder NAT mit privater Adresse gedacht, da der COTURN-Service für Signaling öffentlich zugänglich sein muss.
   * Das gilt nicht für die Nextcloud Instanzen. Diese dürfen gerne hinter z.B. einem reverse Proxy geschaltet werden.
-* einen Server mit Debian 13, auf dem das Script ausgeführt wird
-* eine Subdomain für den Server
-* einen Email-Account
+* einen Server mit **Debian 13 Trixie**, auf dem das Script ausgeführt wird
+* eine Subdomain für den Server z.B. `nc-workhorse.example.org`
+* einen Email-Account zugänglich via SMTP
 
 ## Nextcloud
 Eine Nextcloud können Sie entweder selbst hosten oder sich einfach bei einem Anbieter eine gemanagte mieten. Wichtig ist hier, dass Sie einen Anbieter wählen, bei dem Sie auch Zugang zu dem Admin User haben. Ich empfehle hier immer gern die Storage-Share von Hetzner. 
