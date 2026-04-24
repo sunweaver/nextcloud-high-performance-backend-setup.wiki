@@ -140,29 +140,31 @@ Die Keys und URLs tragen Sie bitte in die Nextcloud ein. Die passende Anleitung 
 
 ## Dienste und Logdateien
 
-**Dienste Status abfragen:**<br>
-sytemctl status nginx<br>
-systemctl status nextcloud-spreed-signaling.service<br>
-systemctl status janus.service<br>
-systemctl status nats-server.service<br>
-systemctl status coturn.service<br>
+**Status der Dienste abfragen:**<br>
+```
+$ sudo systemctl status nginx
+$ sudo systemctl status nextcloud-spreed-signaling.service
+$ sudo systemctl status janus.service
+$ sudo systemctl status nats-server.service
+$ sudo systemctl status coturn.service
+```
 
 **Logdatein ansehen:**<br>
-journalctl -u nginx -f<br>
-tail -f /var/log/nginx/access.log<br>
-tail -f /var/log/nginx/error.log<br>
+```
+$ sudo journalctl -u nginx -f
+$ sudo tail -f /var/log/nginx/access.log
+$ sudo tail -f /var/log/nginx/error.log
 
-journalctl -u nextcloud-spreed-signaling -f<br>
-journalctl -u janus -f<br>
-journalctl -u nats-server -f<br>
-journalctl -u coturn.service -f<br>
+$ sudo journalctl -u nextcloud-spreed-signaling
+$ sudo journalctl -u janus
+$ sudo journalctl -u nats-server
+$ sudo journalctl -u coturn.service
+```
 
 **Erweitertes Logs:**
 
-Dazu folgendes Installieren: 
-apt install rsyslog logrotate<br>
+Dazu folgendes installieren:<br>
+`$ sudo apt install rsyslog logrotate`
 
-`less /var/log/syslog` + STRG+F<br>
-Zum Beenden: STRG+C + q
-
-
+`sudo less /var/log/syslog` + **STRG+F**<br>
+Zum Beenden: **STRG+C** + **q**
