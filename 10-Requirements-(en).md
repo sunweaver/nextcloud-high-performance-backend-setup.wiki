@@ -74,4 +74,4 @@ Please note the following data for the script:
 Smtp-Server
 Username
 password
-If you have all data together you can now [continue with the Easy Setup Script :-)](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/02-Setup-Script)
+If you have all data together you can now [continue with the easy Setup Script :-)](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/11-Setup-Script-(en))
