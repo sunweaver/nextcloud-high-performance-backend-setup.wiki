@@ -2,9 +2,9 @@ This script automatically installs the Nextcloud High Performance Backend with i
 
 In the wiki you will find all important information about the installation.
 
-[requirements](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/01-Voraussetzung)
+[Requirements](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/10-Requirements-(en))
 
-[Install Setup](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/02-Setup-Script)
+[Install Setup](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/11-Setup-Script-(en))
 
 [Nextcloud settings](https://github.com/sunweaver/nextcloud-high-performance-backend-setup/wiki/03-Nextcloud-Einstellung)
 
